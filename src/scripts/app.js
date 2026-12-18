@@ -192,7 +192,7 @@ function resetTerminal() {
 function runTerminalCommand(raw) {
   const value = String(raw ?? '').trim();
   if (!value) return;
-  terminalLine(`alex@project:~$ ${value}`, 'command');
+  terminalLine(`alex@anderson:~$ ${value}`, 'command');
   terminalHistory.unshift(value);
   historyIndex = -1;
   const command = parseTerminalCommand(value);
