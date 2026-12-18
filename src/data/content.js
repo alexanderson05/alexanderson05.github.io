@@ -201,8 +201,8 @@ export const projects = [
     title:{en:'This Website',fa:'همین وب‌سایت'},
     status:{en:'Live · bilingual',fa:'زنده · دوزبانه'},
     role:{en:'Designer & developer',fa:'طراح و توسعه‌دهنده'},
-    description:{en:'My personal portfolio — Persian RTL and English, dark/light themes, an interactive terminal, and a Telegram inquiry builder, deployed with GitHub Actions to GitHub Pages.',fa:'نمونه‌کار شخصی من؛ فارسی راست‌به‌چپ و انگلیسی، تم روشن/تیره، ترمینال تعاملی و سازنده درخواست تلگرام، مستقر با GitHub Actions روی GitHub Pages.'},
-    highlights:{en:['EN/FA with RTL/LTR','Interactive terminal','No tracking analytics'],fa:['انگلیسی/فارسی با راست‌به‌چپ و چپ‌به‌راست','ترمینال تعاملی','بدون ابزار ردیابی']},
+    description:{en:'My personal portfolio — Persian RTL and English, dark/light themes and a Telegram inquiry builder, deployed with GitHub Actions to GitHub Pages.',fa:'نمونه‌کار شخصی من؛ فارسی راست‌به‌چپ و انگلیسی، تم روشن/تیره و سازنده درخواست تلگرام، مستقر با GitHub Actions روی GitHub Pages.'},
+    highlights:{en:['EN/FA with RTL/LTR','No tracking analytics'],fa:['انگلیسی/فارسی با راست‌به‌چپ و چپ‌به‌راست','بدون ابزار ردیابی']},
     tech:['HTML','CSS','JavaScript','GitHub Actions'], url:'https://github.com/alexanderson05/alexanderson05.github.io', linkType:'repo'
   },
   {
