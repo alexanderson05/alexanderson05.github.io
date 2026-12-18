@@ -1,0 +1,337 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Alex Project — Independent Digital Creator, Software & Automation</title>
+  <meta name="description" content="Personal website of Alex Project: biography, education, languages, freelance services, software projects, automation, translation, and collaboration.">
+  <meta name="author" content="Alex Project">
+  <meta name="theme-color" content="#111318">
+  <link rel="canonical" href="https://alexanderson05.github.io/">
+  <link rel="alternate" hreflang="en" href="https://alexanderson05.github.io/?lang=en">
+  <link rel="alternate" hreflang="fa" href="https://alexanderson05.github.io/?lang=fa">
+  <link rel="alternate" hreflang="x-default" href="https://alexanderson05.github.io/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Alex Project">
+  <meta property="og:title" content="Alex Project — Independent Digital Creator">
+  <meta property="og:description" content="Biography, freelance services, software projects, automation, translation, and collaboration.">
+  <meta property="og:url" content="https://alexanderson05.github.io/">
+  <meta property="og:image" content="https://alexanderson05.github.io/assets/og-cover.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Alex Project — Independent Digital Creator">
+  <meta name="twitter:description" content="Software & automation, technology, translation, and freelance services.">
+  <meta name="twitter:image" content="https://alexanderson05.github.io/assets/og-cover.png">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="site.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;600;700&family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="src/styles/main.css">
+  <script>
+    (() => {
+      try {
+        const theme = localStorage.getItem('alex-project-theme');
+        const lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('alex-project-language') || 'en';
+        if (theme) document.documentElement.dataset.theme = theme;
+        if (['en','fa'].includes(lang)) {
+          document.documentElement.lang = lang;
+          document.documentElement.dir = lang === 'fa' ? 'rtl' : 'ltr';
+        }
+      } catch (_) {}
+    })();
+  </script>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Alex Project","url":"https://alexanderson05.github.io/","sameAs":["https://github.com/alexanderson05"],"jobTitle":"Independent Digital Creator","knowsLanguage":["fa","en"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Islamic Azad University, Tabriz"}}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skip">Skip to content</a>
+  <div class="ambient" aria-hidden="true"><span></span><span></span><span></span></div>
+
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Alex Project home">
+      <span class="monogram" aria-hidden="true"><svg viewBox="0 0 64 64" role="img"><path d="M12 50 27 14h8l15 36h-9l-3.4-8.6H26.4L23 50H12Zm17.2-16h5.6L32 26.8 29.2 34Z"/><path class="monogram-x" d="m43 18 9 10-9 10M52 18l-9 10 9 10"/></svg></span>
+      <span class="brand-text"><strong>Alex Project</strong><small>AX · Digital Creator</small></span>
+    </a>
+
+    <nav class="main-nav" id="main-nav" aria-label="Primary">
+      <a href="#about" data-i18n="nav.about">About</a>
+      <a href="#services" data-i18n="nav.services">Services</a>
+      <a href="#portfolio" data-i18n="nav.portfolio">Portfolio</a>
+      <a href="#skills" data-i18n="nav.skills">Skills</a>
+      <a href="#interests" data-i18n="nav.interests">Interests</a>
+      <a href="#terminal" data-i18n="nav.terminal">Terminal</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="language-switcher" role="group" aria-label="Language">
+        <button type="button" data-lang="en">EN</button>
+        <button type="button" data-lang="fa">فا</button>
+      </div>
+      <button class="icon-button" id="theme-toggle" type="button" aria-label="Toggle color theme"><span aria-hidden="true">◐</span></button>
+      <button class="icon-button print-button" id="print-button" type="button" aria-label="Print CV"><span aria-hidden="true">⎙</span></button>
+      <button class="icon-button menu-button" id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation"><span aria-hidden="true">☰</span></button>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero section" id="home" aria-labelledby="hero-title">
+      <div class="hero-copy reveal">
+        <p class="eyebrow"><span class="status-dot"></span><span data-i18n="hero.eyebrow">Independent digital creator</span></p>
+        <h1 id="hero-title" dir="ltr"><span data-i18n="hero.titleA">Alex</span> <em data-i18n="hero.titleB">Project</em></h1>
+        <p class="hero-role" data-i18n="hero.role">Software & Automation · Technology · Translation · Freelance Services</p>
+        <p class="hero-intro" data-i18n="hero.intro"></p>
+        <p class="hero-statement" data-i18n="hero.statement"></p>
+        <div class="hero-actions">
+          <a class="button primary" href="#about" data-i18n="hero.aboutCta">About me</a>
+          <a class="button" href="#portfolio" data-i18n="hero.portfolioCta">Explore portfolio</a>
+          <a class="button" href="#services" data-i18n="hero.servicesCta">Freelance services</a>
+          <a class="button ghost" href="https://github.com/alexanderson05" target="_blank" rel="noreferrer"><span aria-hidden="true">◆</span> <span data-i18n="hero.githubCta">GitHub profile</span></a>
+        </div>
+        <p class="availability"><span aria-hidden="true">●</span> <span data-i18n="hero.availability"></span></p>
+      </div>
+
+      <aside class="hero-panel reveal" aria-label="Alex Project profile summary">
+        <div class="orbit-card">
+          <div class="orbit orbit-one" aria-hidden="true"></div>
+          <div class="orbit orbit-two" aria-hidden="true"></div>
+          <div class="ax-core" aria-hidden="true">AX</div>
+          <span class="orbit-chip chip-a">EN · FA</span>
+          <span class="orbit-chip chip-b">Workers</span>
+          <span class="orbit-chip chip-c">Telegram</span>
+          <span class="orbit-chip chip-d">Xray</span>
+        </div>
+        <div class="focus-card">
+          <p class="mini-label" data-i18n="hero.focusLabel">Current focus</p>
+          <ul id="focus-list"></ul>
+        </div>
+        <div class="stats-card" aria-live="polite">
+          <p class="mini-label" data-i18n="hero.statsLabel">Public GitHub snapshot</p>
+          <div class="stats-grid">
+            <div><strong id="stat-repos">—</strong><span data-i18n="hero.repos">Public repositories</span></div>
+            <div><strong id="stat-followers">—</strong><span data-i18n="hero.followers">Followers</span></div>
+            <div><strong id="stat-stars">14</strong><span data-i18n="hero.stars">Stars across listed projects</span></div>
+          </div>
+          <p class="stats-note" id="stats-note"></p>
+        </div>
+      </aside>
+    </section>
+
+    <div class="marquee" aria-hidden="true"><div>SOFTWARE ✦ AUTOMATION ✦ TRANSLATION ✦ TELEGRAM ✦ CLOUDFLARE ✦ ANDROID ✦ NETWORKING ✦ DOCUMENTATION ✦ SOFTWARE ✦ AUTOMATION ✦ TRANSLATION ✦ TELEGRAM ✦ CLOUDFLARE ✦ ANDROID ✦ NETWORKING ✦ DOCUMENTATION ✦</div></div>
+
+    <section class="section" id="about" aria-labelledby="about-title">
+      <div class="section-heading reveal">
+        <p class="kicker" data-i18n="sections.aboutKicker"></p>
+        <h2 id="about-title" data-i18n="sections.aboutTitle"></h2>
+        <p data-i18n="sections.aboutLead"></p>
+      </div>
+      <div class="about-grid">
+        <article class="prose-card reveal" id="bio-copy"></article>
+        <aside class="profile-card reveal">
+          <h3 data-i18n="about.profileTitle"></h3>
+          <dl id="profile-list"></dl>
+          <h3 data-i18n="about.valuesTitle"></h3>
+          <ul class="chip-list" id="values-list"></ul>
+        </aside>
+      </div>
+
+      <div class="education-grid">
+        <article class="education-card reveal">
+          <p class="mini-label" data-i18n="sections.educationKicker"></p>
+          <h3 data-i18n="sections.educationTitle"></h3>
+          <p class="institution" data-i18n="sections.educationInstitution"></p>
+          <p data-i18n="sections.educationText"></p>
+        </article>
+        <article class="languages-card reveal">
+          <p class="mini-label" data-i18n="sections.languagesKicker"></p>
+          <h3 data-i18n="sections.languagesTitle"></h3>
+          <p data-i18n="sections.languagesLead"></p>
+          <div class="language-grid" id="language-grid"></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="services" aria-labelledby="services-title">
+      <div class="section-heading reveal">
+        <p class="kicker" data-i18n="sections.servicesKicker"></p>
+        <h2 id="services-title" data-i18n="sections.servicesTitle"></h2>
+        <p data-i18n="sections.servicesLead"></p>
+      </div>
+      <div class="filter-bar reveal" id="service-filters" role="group" aria-label="Service filters"></div>
+      <div class="card-grid services-grid" id="services-grid"></div>
+      <p class="section-note reveal" data-i18n="services.note"></p>
+    </section>
+
+    <section class="section" id="portfolio" aria-labelledby="portfolio-title">
+      <div class="section-heading reveal">
+        <p class="kicker" data-i18n="sections.portfolioKicker"></p>
+        <h2 id="portfolio-title" data-i18n="sections.portfolioTitle"></h2>
+        <p data-i18n="sections.portfolioLead"></p>
+      </div>
+      <div class="portfolio-tabs reveal" role="tablist" aria-label="Portfolio categories">
+        <button type="button" role="tab" data-portfolio-tab="personal" aria-selected="true"></button>
+        <button type="button" role="tab" data-portfolio-tab="client" aria-selected="false"></button>
+        <button type="button" role="tab" data-portfolio-tab="collaborations" aria-selected="false"></button>
+      </div>
+      <div class="filter-bar reveal" id="project-filters" role="group" aria-label="Project filters"></div>
+      <div id="portfolio-panels">
+        <div class="card-grid projects-grid" id="personal-projects" role="tabpanel"></div>
+        <div id="client-projects" role="tabpanel" hidden></div>
+        <div id="collaboration-projects" role="tabpanel" hidden></div>
+      </div>
+    </section>
+
+    <section class="section" id="skills" aria-labelledby="skills-title">
+      <div class="section-heading reveal">
+        <p class="kicker" data-i18n="sections.skillsKicker"></p>
+        <h2 id="skills-title" data-i18n="sections.skillsTitle"></h2>
+        <p data-i18n="sections.skillsLead"></p>
+      </div>
+      <div class="card-grid skills-grid" id="skills-grid"></div>
+      <div class="timeline-wrap reveal">
+        <div>
+          <h3 data-i18n="sections.timelineTitle"></h3>
+          <p data-i18n="sections.timelineLead"></p>
+        </div>
+        <ol class="timeline" id="timeline-list"></ol>
+      </div>
+    </section>
+
+    <section class="section" id="interests" aria-labelledby="interests-title">
+      <div class="section-heading reveal">
+        <p class="kicker" data-i18n="sections.interestsKicker"></p>
+        <h2 id="interests-title" data-i18n="sections.interestsTitle"></h2>
+        <p data-i18n="sections.interestsLead"></p>
+      </div>
+      <div class="card-grid interests-grid" id="interests-grid"></div>
+    </section>
+
+    <section class="section" id="terminal" aria-labelledby="terminal-title">
+      <div class="section-heading reveal">
+        <p class="kicker" data-i18n="sections.terminalKicker"></p>
+        <h2 id="terminal-title" data-i18n="sections.terminalTitle"></h2>
+        <p data-i18n="sections.terminalLead"></p>
+      </div>
+      <div class="terminal-card reveal">
+        <div class="terminal-topbar">
+          <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
+          <strong data-i18n="terminal.title"></strong>
+          <span class="terminal-badge">AX-OS</span>
+        </div>
+        <div class="terminal-output" id="terminal-output" aria-live="polite" aria-label="Terminal output"></div>
+        <form class="terminal-form" id="terminal-form">
+          <label class="sr-only" for="terminal-input" data-i18n="terminal.inputLabel"></label>
+          <span class="terminal-prompt" aria-hidden="true">alex@project:~$</span>
+          <input id="terminal-input" name="command" autocomplete="off" autocapitalize="none" spellcheck="false">
+          <button type="submit" aria-label="Run command">↵</button>
+        </form>
+        <div class="terminal-commands" id="terminal-commands" aria-label="Suggested commands"></div>
+      </div>
+    </section>
+
+    <section class="section" id="contact" aria-labelledby="contact-title">
+      <div class="section-heading reveal">
+        <p class="kicker" data-i18n="sections.contactKicker"></p>
+        <h2 id="contact-title" data-i18n="sections.contactTitle"></h2>
+        <p data-i18n="sections.contactLead"></p>
+      </div>
+      <div class="contact-grid">
+        <aside class="contact-card reveal">
+          <span class="contact-icon" aria-hidden="true">◆</span>
+          <h3 data-i18n="contact.githubTitle"></h3>
+          <p data-i18n="contact.githubText"></p>
+          <div class="hero-actions">
+            <a class="button primary" href="https://github.com/alexanderson05" target="_blank" rel="noreferrer" data-i18n="contact.openGithub"></a>
+            <a class="button" href="https://t.me/alexanderson05" target="_blank" rel="noreferrer" data-i18n="contact.openTelegram"></a>
+          </div>
+          <div class="contact-meta">
+            <span>Alex Project</span>
+            <span>@alexanderson05</span>
+            <span>EN · FA</span>
+          </div>
+        </aside>
+
+        <form class="inquiry-form reveal" id="inquiry-form" novalidate>
+          <div class="form-heading">
+            <h3 data-i18n="contact.formTitle"></h3>
+            <p data-i18n="contact.formLead"></p>
+          </div>
+          <div class="form-grid">
+            <div class="field">
+              <label for="field-name" data-i18n="contact.fields.name"></label>
+              <input id="field-name" name="name" autocomplete="name" required aria-describedby="error-name">
+              <p class="field-error" id="error-name" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="field-category" data-i18n="contact.fields.category"></label>
+              <select id="field-category" name="category" required aria-describedby="error-category"></select>
+              <p class="field-error" id="error-category" role="alert"></p>
+            </div>
+            <div class="field full">
+              <label for="field-description" data-i18n="contact.fields.description"></label>
+              <textarea id="field-description" name="description" rows="6" required minlength="20" aria-describedby="error-description"></textarea>
+              <p class="field-error" id="error-description" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="field-timeframe" data-i18n="contact.fields.timeframe"></label>
+              <input id="field-timeframe" name="timeframe" aria-describedby="error-timeframe">
+              <p class="field-error" id="error-timeframe" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="field-budget" data-i18n="contact.fields.budget"></label>
+              <input id="field-budget" name="budget" aria-describedby="error-budget">
+              <p class="field-error" id="error-budget" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="field-method" data-i18n="contact.fields.method"></label>
+              <select id="field-method" name="method" required aria-describedby="error-method"></select>
+              <p class="field-error" id="error-method" role="alert"></p>
+            </div>
+            <div class="field">
+              <label for="field-details" data-i18n="contact.fields.details"></label>
+              <input id="field-details" name="details" required aria-describedby="error-details">
+              <p class="field-error" id="error-details" role="alert"></p>
+            </div>
+            <div class="honeypot" aria-hidden="true">
+              <label for="field-company">Company</label>
+              <input id="field-company" name="company" tabindex="-1" autocomplete="off">
+            </div>
+            <label class="consent full">
+              <input id="field-consent" name="consent" type="checkbox" required aria-describedby="error-consent">
+              <span data-i18n="contact.fields.consent"></span>
+            </label>
+            <p class="field-error full" id="error-consent" role="alert"></p>
+          </div>
+          <p class="privacy-note" data-i18n="contact.privacy"></p>
+          <div class="form-actions">
+            <button class="button primary" type="submit" data-i18n="contact.submit"></button>
+            <button class="button" type="button" id="copy-brief" disabled data-i18n="contact.copy"></button>
+            <button class="button" type="button" id="download-brief" disabled data-i18n="contact.download"></button>
+          </div>
+          <p class="form-status" id="form-status" aria-live="polite"></p>
+          <label class="sr-only" for="brief-output">Inquiry brief</label>
+          <textarea class="brief-output" id="brief-output" rows="10" readonly hidden></textarea>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>Alex Project</strong>
+      <p data-i18n="footer.text"></p>
+    </div>
+    <nav aria-label="Footer">
+      <a href="https://github.com/alexanderson05" target="_blank" rel="noreferrer">GitHub</a>
+      <a href="https://github.com/alexanderson05/alexanderson05.github.io" target="_blank" rel="noreferrer" data-i18n="footer.source"></a>
+      <a href="#home" data-i18n="footer.top"></a>
+    </nav>
+    <p id="copyright"></p>
+  </footer>
+
+  <a class="back-to-top" href="#home" id="back-to-top" aria-label="Back to top">↑</a>
+  <noscript><div class="noscript">Alex Project — Independent Digital Creator. Enable JavaScript for the full trilingual interactive website, or visit github.com/alexanderson05.</div></noscript>
+  <script type="module" src="src/scripts/app.js"></script>
+</body>
+</html>
