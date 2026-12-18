@@ -1,4 +1,4 @@
-name: Test and deploy Alex Project website
+name: Test and deploy Alex Anderson website
 
 on:
   push:
