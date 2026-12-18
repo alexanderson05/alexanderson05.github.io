@@ -4,7 +4,7 @@ import { readFile } from 'node:fs/promises';
 import en from '../src/locales/en.js';
 import fa from '../src/locales/fa.js';
 import { services, projects, skillGroups, interests, site } from '../src/data/content.js';
-import { flattenKeys, validateInquiry, buildInquiryBrief, parseTerminalCommand, normalizeLanguage } from '../src/scripts/core.js';
+import { flattenKeys, validateInquiry, buildInquiryBrief, normalizeLanguage } from '../src/scripts/core.js';
 
 const root = new URL('../', import.meta.url);
 
@@ -85,13 +85,6 @@ test('inquiry brief includes the complete request', () => {
   assert.match(brief, /@example/);
 });
 
-test('terminal accepts only the simulated command set', () => {
-  for (const command of ['help','whoami','about','skills','projects','services','education','languages','github','contact','clear']) {
-    assert.equal(parseTerminalCommand(command), command);
-  }
-  assert.equal(parseTerminalCommand('rm -rf /'), null);
-  assert.equal(parseTerminalCommand(''), null);
-});
 
 test('public identity and privacy boundaries are preserved', async () => {
   assert.equal(site.githubUsername, 'alexanderson05');
@@ -106,9 +99,9 @@ test('public identity and privacy boundaries are preserved', async () => {
   assert.match(combined, /Alex Anderson/);
 });
 
-test('HTML includes SEO, accessibility, form, and terminal hooks', async () => {
+test('HTML includes SEO, accessibility, and form hooks', async () => {
   const html = await readFile(new URL('index.html', root), 'utf8');
-  for (const expected of ['rel="canonical"','property="og:title"','name="twitter:card"','class="skip-link"','id="inquiry-form"','id="terminal-input"','hreflang="fa"','application/ld+json']) {
+  for (const expected of ['rel="canonical"','property="og:title"','name="twitter:card"','class="skip-link"','id="inquiry-form"','hreflang="fa"','application/ld+json']) {
     assert.ok(html.includes(expected), expected);
   }
 });
