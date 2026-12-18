@@ -1,7 +1,7 @@
 import en from '../locales/en.js';
 import fa from '../locales/fa.js';
 import { site, services, projects, skillGroups, interests } from '../data/content.js';
-import { normalizeLanguage, getPath, validateInquiry, buildInquiryBrief, parseTerminalCommand, TERMINAL_COMMANDS } from './core.js';
+import { normalizeLanguage, getPath, validateInquiry, buildInquiryBrief } from './core.js';
 
 const locales = { en, fa };
 const $ = (selector, root = document) => root.querySelector(selector);
@@ -13,8 +13,6 @@ let locale = locales[language];
 let serviceFilter = 'all';
 let projectFilter = 'all';
 let portfolioTab = 'personal';
-let terminalHistory = [];
-let historyIndex = -1;
 let formStartedAt = Date.now();
 let currentBrief = '';
 
@@ -172,44 +170,6 @@ function renderInterests() {
     </article>`).join('');
 }
 
-function terminalLine(text, type = 'response') {
-  const line = document.createElement('p');
-  line.className = `terminal-line ${type}`;
-  line.textContent = text;
-  $('#terminal-output').append(line);
-  $('#terminal-output').scrollTop = $('#terminal-output').scrollHeight;
-}
-
-function resetTerminal() {
-  $('#terminal-output').innerHTML = '';
-  terminalLine(locale.terminal.welcome, 'system');
-  terminalLine(locale.terminal.help, 'response');
-  $('#terminal-input').placeholder = locale.terminal.placeholder;
-  $('#terminal-commands').innerHTML = TERMINAL_COMMANDS.map((command) => `<button type="button" data-command="${command}">${command}</button>`).join('');
-  $$('[data-command]').forEach((button) => button.addEventListener('click', () => runTerminalCommand(button.dataset.command)));
-}
-
-function runTerminalCommand(raw) {
-  const value = String(raw ?? '').trim();
-  if (!value) return;
-  terminalLine(`alex@anderson:~$ ${value}`, 'command');
-  terminalHistory.unshift(value);
-  historyIndex = -1;
-  const command = parseTerminalCommand(value);
-  if (!command) {
-    terminalLine(locale.terminal.unknown);
-  } else if (command === 'clear') {
-    $('#terminal-output').innerHTML = '';
-    terminalLine(locale.terminal.cleared, 'system');
-  } else {
-    terminalLine(locale.terminal[command]);
-    const targets = {about:'#about',skills:'#skills',projects:'#portfolio',services:'#services',education:'#about',languages:'#about',contact:'#contact'};
-    if (command === 'github') window.open(site.githubUrl, '_blank', 'noopener,noreferrer');
-    if (targets[command]) setTimeout(() => $(targets[command])?.scrollIntoView({behavior:'smooth', block:'start'}), 650);
-  }
-  $('#terminal-input').value = '';
-}
-
 function renderFormOptions() {
   const category = $('#field-category');
   const method = $('#field-method');
@@ -231,7 +191,7 @@ function renderAll() {
   applyStaticText();
   renderHero(); renderAbout(); renderServiceFilters(); renderServices();
   renderProjectFilters(); renderProjects(); renderSkills(); renderInterests();
-  resetTerminal(); renderFormOptions(); observeReveals();
+  renderFormOptions(); observeReveals();
 }
 
 async function loadGitHubStats() {
@@ -297,23 +257,6 @@ $$('[data-portfolio-tab]').forEach((button) => button.addEventListener('click', 
   portfolioTab = button.dataset.portfolioTab;
   renderProjects(); observeReveals();
 }));
-
-$('#terminal-form').addEventListener('submit', (event) => {
-  event.preventDefault();
-  runTerminalCommand($('#terminal-input').value);
-});
-$('#terminal-input').addEventListener('keydown', (event) => {
-  if (event.key === 'ArrowUp') {
-    event.preventDefault();
-    historyIndex = Math.min(historyIndex + 1, terminalHistory.length - 1);
-    if (terminalHistory[historyIndex]) $('#terminal-input').value = terminalHistory[historyIndex];
-  }
-  if (event.key === 'ArrowDown') {
-    event.preventDefault();
-    historyIndex = Math.max(historyIndex - 1, -1);
-    $('#terminal-input').value = historyIndex >= 0 ? terminalHistory[historyIndex] : '';
-  }
-});
 
 function clearFormErrors() {
   $$('.field-error').forEach((element) => { element.textContent = ''; });

@@ -1,5 +1,4 @@
 export const SUPPORTED_LANGUAGES = ['en', 'fa'];
-export const TERMINAL_COMMANDS = ['help','whoami','about','skills','projects','services','education','languages','github','contact','clear'];
 
 export function normalizeLanguage(value) {
   return SUPPORTED_LANGUAGES.includes(value) ? value : 'fa';
@@ -42,10 +41,6 @@ export function buildInquiryBrief(values, labels) {
   return lines.join('\n');
 }
 
-export function parseTerminalCommand(raw) {
-  const command = String(raw ?? '').trim().toLowerCase().split(/\s+/)[0] || '';
-  return TERMINAL_COMMANDS.includes(command) ? command : null;
-}
 
 export function flattenKeys(value, prefix = '', output = []) {
   if (Array.isArray(value)) {
