@@ -1,6 +1,6 @@
 import en from '../locales/en.js';
 import fa from '../locales/fa.js';
-import { site, services, projects, clientProjects, collaborations, skillGroups, interests } from '../data/content.js';
+import { site, services, projects, skillGroups, interests } from '../data/content.js';
 import { normalizeLanguage, getPath, validateInquiry, buildInquiryBrief, parseTerminalCommand, TERMINAL_COMMANDS } from './core.js';
 
 const locales = { en, fa };
@@ -8,7 +8,7 @@ const $ = (selector, root = document) => root.querySelector(selector);
 const $$ = (selector, root = document) => [...root.querySelectorAll(selector)];
 const escapeHtml = (value) => String(value ?? '').replace(/[&<>'"]/g, (char) => ({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[char]));
 
-let language = normalizeLanguage(new URLSearchParams(location.search).get('lang') || localStorage.getItem('alex-project-language') || document.documentElement.lang);
+let language = normalizeLanguage(new URLSearchParams(location.search).get('lang') || localStorage.getItem('alex-anderson-language') || localStorage.getItem('alex-project-language') || document.documentElement.lang);
 let locale = locales[language];
 let serviceFilter = 'all';
 let projectFilter = 'all';
@@ -52,6 +52,8 @@ function renderAbout() {
   $('#bio-copy').innerHTML = locale.about.paragraphs.map((paragraph) => `<p>${escapeHtml(paragraph)}</p>`).join('');
   $('#profile-list').innerHTML = locale.about.profile.map(([key, value]) => `<div><dt>${escapeHtml(key)}</dt><dd>${escapeHtml(value)}</dd></div>`).join('');
   $('#values-list').innerHTML = locale.about.values.map((value) => `<li>${escapeHtml(value)}</li>`).join('');
+  $('#education-list').innerHTML = locale.sections.educationItems.map((item) => `
+    <div class="education-item"><h4>${escapeHtml(item.title)}</h4><p class="institution">${escapeHtml(item.institution)}</p><p>${escapeHtml(item.text)}</p></div>`).join('');
   $('#language-grid').innerHTML = locale.languages.map((item) => `
     <article class="language-card">
       <strong>${escapeHtml(item.name)}</strong><span>${escapeHtml(item.native)}</span><p>${escapeHtml(item.text)}</p>
@@ -67,7 +69,7 @@ function renderServiceFilters() {
     automation: {en:'Automation',fa:'اتوماسیون'}[language],
     software: {en:'Software',fa:'نرم‌افزار'}[language],
     networking: {en:'Networking',fa:'شبکه'}[language],
-    education: {en:'Education',fa:'آموزش'}[language]
+    creative: {en:'Creative',fa:'خلاقانه'}[language]
   };
   $('#service-filters').innerHTML = categories.map((category) => `
     <button type="button" data-service-filter="${category}" aria-pressed="${serviceFilter === category}">${escapeHtml(labels[category])}</button>`).join('');
@@ -94,26 +96,21 @@ function renderServices() {
       <a class="card-link" href="#contact" data-inquiry-category="${escapeHtml(service.id)}">${escapeHtml(locale.services.inquire)} →</a>
     </article>`).join('');
   $$('[data-inquiry-category]').forEach((link) => link.addEventListener('click', () => {
-    const map = {translation:0,websites:1,telegram:2,utilities:3,apis:4,networking:5,documentation:6,education:7};
+    const map = Object.fromEntries(services.map((service, index) => [service.id, index]));
     const select = $('#field-category');
     if (select.options[map[link.dataset.inquiryCategory]]) select.selectedIndex = map[link.dataset.inquiryCategory];
   }));
 }
 
 function renderPortfolioTabs() {
-  const labels = {personal:locale.portfolio.personal, client:locale.portfolio.client, collaborations:locale.portfolio.collaborations};
   $$('[data-portfolio-tab]').forEach((button) => {
-    button.textContent = labels[button.dataset.portfolioTab];
+    button.textContent = locale.portfolio[button.dataset.portfolioTab];
     button.setAttribute('aria-selected', String(button.dataset.portfolioTab === portfolioTab));
   });
-  $('#personal-projects').hidden = portfolioTab !== 'personal';
-  $('#client-projects').hidden = portfolioTab !== 'client';
-  $('#collaboration-projects').hidden = portfolioTab !== 'collaborations';
-  $('#project-filters').hidden = portfolioTab !== 'personal';
 }
 
 function renderProjectFilters() {
-  const filters = ['all','web','automation','android','networking','education','ongoing'];
+  const filters = ['all','web','automation','android','networking','language','creative','education','ongoing'];
   $('#project-filters').innerHTML = filters.map((filter) => `
     <button type="button" data-project-filter="${filter}" aria-pressed="${projectFilter === filter}">${escapeHtml(locale.portfolio.filters[filter])}</button>`).join('');
   $$('[data-project-filter]').forEach((button) => button.addEventListener('click', () => {
@@ -123,32 +120,34 @@ function renderProjectFilters() {
 }
 
 function projectCard(project) {
-  const meta = [project.version, project.license, project.stars !== null ? `★ ${project.stars}` : ''].filter(Boolean);
+  const meta = [project.version, project.license, project.stars !== null && project.stars !== undefined ? `★ ${project.stars}` : ''].filter(Boolean);
   const link = project.url
     ? `<a class="card-link" href="${escapeHtml(project.url)}" target="_blank" rel="noreferrer">${escapeHtml(project.linkType === 'repo' ? locale.portfolio.viewRepo : locale.portfolio.visit)} →</a>`
     : `<span class="card-link" aria-disabled="true">${escapeHtml(locale.portfolio.noPublicLink)}</span>`;
+  const imageSrc = language === 'fa' && project.imageFa ? project.imageFa : project.image;
+  const media = imageSrc
+    ? `<figure class="project-media ${project.imageKind === 'logo' ? 'is-logo' : ''}"><img src="${escapeHtml(imageSrc)}" alt="${escapeHtml(local(project.imageAlt))}" loading="lazy"></figure>`
+    : `<figure class="project-media is-graphic" aria-hidden="true"><span>${escapeHtml(project.icon)}</span></figure>`;
   return `
     <article class="project-card reveal">
-      <div class="card-icon" aria-hidden="true">${escapeHtml(project.icon)}</div>
+      ${media}
+      <div class="project-body">
       <span class="status-pill">${escapeHtml(local(project.status))}</span>
       <h3>${escapeHtml(local(project.title))}</h3>
       ${meta.length ? `<p class="project-meta">${meta.map(escapeHtml).join(' · ')}</p>` : ''}
+      <p class="project-role"><strong>${escapeHtml(locale.portfolio.role)}:</strong> ${escapeHtml(local(project.role))}</p>
       <p>${escapeHtml(local(project.description))}</p>
       <ul class="project-highlights">${local(project.highlights).map((item) => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
       <ul class="tag-list">${project.tech.map((tech) => `<li>${escapeHtml(tech)}</li>`).join('')}</ul>
       ${link}
+      </div>
     </article>`;
 }
 
-function emptyState(title, text) {
-  return `<div class="empty-state reveal"><div class="card-icon" aria-hidden="true">◇</div><h3>${escapeHtml(title)}</h3><p>${escapeHtml(text)}</p><a class="button primary" href="#contact">${escapeHtml(locale.portfolio.invite)}</a></div>`;
-}
-
 function renderProjects() {
-  const visible = projects.filter((project) => projectFilter === 'all' || project.filters.includes(projectFilter));
-  $('#personal-projects').innerHTML = visible.map(projectCard).join('');
-  $('#client-projects').innerHTML = clientProjects.length ? clientProjects.map(projectCard).join('') : emptyState(locale.portfolio.clientEmptyTitle, locale.portfolio.clientEmptyText);
-  $('#collaboration-projects').innerHTML = collaborations.length ? collaborations.map(projectCard).join('') : emptyState(locale.portfolio.collabEmptyTitle, locale.portfolio.collabEmptyText);
+  const visible = projects.filter((project) => project.categories.includes(portfolioTab))
+    .filter((project) => projectFilter === 'all' || project.filters.includes(projectFilter));
+  $('#portfolio-grid').innerHTML = visible.map(projectCard).join('');
   renderPortfolioTabs();
 }
 
@@ -267,7 +266,7 @@ function observeReveals() {
 
 function setLanguage(next) {
   language = normalizeLanguage(next);
-  localStorage.setItem('alex-project-language', language);
+  localStorage.setItem('alex-anderson-language', language);
   const url = new URL(location.href);
   url.searchParams.set('lang', language);
   history.replaceState({}, '', url);
@@ -280,7 +279,7 @@ $$('[data-lang]').forEach((button) => button.addEventListener('click', () => set
 $('#theme-toggle').addEventListener('click', () => {
   const next = document.documentElement.dataset.theme === 'light' ? 'dark' : 'light';
   document.documentElement.dataset.theme = next;
-  localStorage.setItem('alex-project-theme', next);
+  localStorage.setItem('alex-anderson-theme', next);
   document.querySelector('meta[name="theme-color"]').content = next === 'light' ? '#f7f5fc' : '#111318';
 });
 $('#print-button').addEventListener('click', () => window.print());
@@ -296,7 +295,7 @@ $$('#main-nav a').forEach((link) => link.addEventListener('click', () => {
 }));
 $$('[data-portfolio-tab]').forEach((button) => button.addEventListener('click', () => {
   portfolioTab = button.dataset.portfolioTab;
-  renderPortfolioTabs(); observeReveals();
+  renderProjects(); observeReveals();
 }));
 
 $('#terminal-form').addEventListener('submit', (event) => {
@@ -371,6 +370,7 @@ $('#inquiry-form').addEventListener('submit', async (event) => {
   output.hidden = false;
   $('#copy-brief').disabled = false;
   $('#download-brief').disabled = false;
+  $('#telegram-brief').disabled = false;
   $('#form-status').textContent = locale.contact.prepared;
   output.focus();
 });
@@ -392,9 +392,16 @@ $('#download-brief').addEventListener('click', () => {
   const url = URL.createObjectURL(blob);
   const link = document.createElement('a');
   link.href = url;
-  link.download = 'alex-project-inquiry.txt';
+  link.download = 'alex-anderson-inquiry.txt';
   link.click();
   URL.revokeObjectURL(url);
+});
+
+$('#telegram-brief').addEventListener('click', async () => {
+  if (!currentBrief) return;
+  try { await navigator.clipboard.writeText(currentBrief); } catch (_) { $('#brief-output').select(); document.execCommand('copy'); }
+  $('#form-status').textContent = locale.contact.copied;
+  window.open(site.telegramUrl, '_blank', 'noopener,noreferrer');
 });
 
 const sectionObserver = new IntersectionObserver((entries) => {

@@ -2,7 +2,7 @@ export const SUPPORTED_LANGUAGES = ['en', 'fa'];
 export const TERMINAL_COMMANDS = ['help','whoami','about','skills','projects','services','education','languages','github','contact','clear'];
 
 export function normalizeLanguage(value) {
-  return SUPPORTED_LANGUAGES.includes(value) ? value : 'en';
+  return SUPPORTED_LANGUAGES.includes(value) ? value : 'fa';
 }
 
 export function getPath(object, path) {
