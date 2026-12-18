@@ -5,7 +5,7 @@ export default {
     description: 'Personal website of Alex Anderson: biography, education, freelance services, software projects, Telegram bots, websites, English voice-over, translation, and automation.'
   },
   skip: 'Skip to content',
-  nav: { home:'Home', about:'About', services:'Services', portfolio:'Portfolio', skills:'Skills', interests:'Interests', terminal:'Terminal', contact:'Contact', menu:'Open navigation', close:'Close navigation', theme:'Toggle color theme', language:'Language', print:'Print resume' },
+  nav: { home:'Home', about:'About', services:'Services', portfolio:'Portfolio', skills:'Skills', interests:'Interests', contact:'Contact', menu:'Open navigation', close:'Close navigation', theme:'Toggle color theme', language:'Language', print:'Print resume' },
   hero: {
     eyebrow: 'Digital creator · Language × Technology',
     titleA: 'Alex', titleB: 'Anderson',
@@ -30,8 +30,7 @@ export default {
     skillsKicker:'04 · Skills', skillsTitle:'What I use, and how confidently I use it.', skillsLead:'No percentages or decorative progress bars — demonstrated experience, working knowledge, familiarity, and active learning.',
     timelineTitle:'Experience path', timelineLead:'A direction of travel, not an invented employment history.',
     interestsKicker:'05 · Personality', interestsTitle:'The interests behind the interface.', interestsLead:'Technology is only one part of the picture.',
-    terminalKicker:'06 · Control panel', terminalTitle:'Ask the site directly.', terminalLead:'A small simulated terminal. Try help, whoami, projects, services, or contact.',
-    contactKicker:'07 · Collaboration', contactTitle:'Have a project in mind?', contactLead:'Message me on Telegram — that is where project conversations happen. Use the brief builder below to prepare a clear, structured first message, then continue in Telegram.'
+    contactKicker:'06 · Collaboration', contactTitle:'Have a project in mind?', contactLead:'Message me on Telegram — that is where project conversations happen. Use the brief builder below to prepare a clear, structured first message, then continue in Telegram.'
   },
   about: {
     paragraphs: [
@@ -66,20 +65,6 @@ export default {
     {phase:'Building', title:'Shipped projects and freelance work', text:'E-commerce websites, Telegram bots that began as freelance commissions, open-source tools, voice-over and video-editing work.'},
     {phase:'Direction', title:'Small useful things, continuously', text:'Several small software and digital projects in mind for the future, built out of curiosity and a love of useful tools.'}
   ],
-  terminal: {
-    title:'alex@anderson: ~/control-panel', placeholder:'Type a command…', inputLabel:'Terminal command', welcome:'Alex Anderson control panel. Type “help” to see available commands.',
-    unknown:'Command not recognized. Type “help”.', cleared:'Terminal cleared.',
-    help:'Commands: help · whoami · about · skills · projects · services · education · languages · github · contact · clear',
-    whoami:"I'm Ali, but I prefer to be called Alex Anderson — a digital creator working across language, translation, software, and automation.",
-    about:'Curious since the Windows XP era. I build practical tools, bots, and bilingual products, and I do English voice-over and translation.',
-    skills:'JavaScript, HTML/CSS, Cloudflare Workers, Telegram Bot API, Android/Kotlin, WordPress, networking tools, translation, voice-over, video editing.',
-    projects:'AlexiRay · PassAnder · AnderX VPN Bot · Anonymous Bot · Automantion Alex · Nexo Gadget · Asannio · ZHE · Asanshekan (in development)',
-    services:'English voice-over, video editing, translation, websites, Telegram bots & automation, utilities, API integrations, documentation, technical setup.',
-    education:'English Translation — IAU. Mechatronics Diploma — Vahdat Technical School.',
-    languages:'Persian · English',
-    github:'https://github.com/alexanderson05',
-    contact:'Telegram is the fastest route: https://t.me/alexanderson05 — or prepare a brief in the contact section below.'
-  },
   contact: {
     githubTitle:'Message me on Telegram', githubText:'Project inquiries go to my Telegram channel’s direct-message panel at @alexanderson05. Prepare a structured brief below, copy it, and send it there — on desktop or mobile. GitHub holds the public code and project history.', openGithub:'Open GitHub', openTelegram:'Open Telegram',
     formTitle:'Project inquiry builder', formLead:'Complete the brief, then copy it and continue the conversation on Telegram. Nothing is stored or sent by this static page.',

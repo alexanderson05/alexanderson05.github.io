@@ -5,7 +5,7 @@ export default {
     description: 'وب‌سایت شخصی Alex Anderson: بیوگرافی، تحصیلات، خدمات فریلنسری، پروژه‌های نرم‌افزاری، ربات تلگرام، وب‌سایت، گویندگی انگلیسی، ترجمه و اتوماسیون.'
   },
   skip: 'رفتن به محتوای اصلی',
-  nav: { home:'خانه', about:'درباره من', services:'خدمات', portfolio:'نمونه‌کارها', skills:'مهارت‌ها', interests:'علاقه‌مندی‌ها', terminal:'ترمینال', contact:'تماس', menu:'باز کردن منو', close:'بستن منو', theme:'تغییر تم رنگی', language:'زبان', print:'چاپ رزومه' },
+  nav: { home:'خانه', about:'درباره من', services:'خدمات', portfolio:'نمونه‌کارها', skills:'مهارت‌ها', interests:'علاقه‌مندی‌ها', contact:'تماس', menu:'باز کردن منو', close:'بستن منو', theme:'تغییر تم رنگی', language:'زبان', print:'چاپ رزومه' },
   hero: {
     eyebrow: 'سازنده دیجیتال · زبان × فناوری',
     titleA: 'Alex', titleB: 'Anderson',
@@ -30,8 +30,7 @@ export default {
     skillsKicker:'۰۴ · مهارت‌ها', skillsTitle:'چه استفاده می‌کنم و با چه اطمینانی.', skillsLead:'بدون درصد و نوار پیشرفت تزئینی؛ تجربه اثبات‌شده، دانش کاری، آشنایی و یادگیری فعال.',
     timelineTitle:'مسیر تجربه', timelineLead:'جهت حرکت، نه سابقه شغلی ساختگی.',
     interestsKicker:'۰۵ · شخصیت', interestsTitle:'علاقه‌هایی پشت رابط کاربری.', interestsLead:'فناوری فقط یک بخش تصویر است.',
-    terminalKicker:'۰۶ · پنل کنترل', terminalTitle:'مستقیم از سایت بپرسید.', terminalLead:'یک ترمینال شبیه‌سازی‌شده کوچک. help، whoami، projects، services یا contact را امتحان کنید.',
-    contactKicker:'۰۷ · همکاری', contactTitle:'پروژه‌ای در ذهن دارید؟', contactLead:'در تلگرام پیام بدهید؛ گفت‌وگوی پروژه‌ها آنجا انجام می‌شود. با سازنده درخواست پایین، یک پیام اول روشن و ساخت‌یافته آماده کنید و در تلگرام ادامه دهید.'
+    contactKicker:'۰۶ · همکاری', contactTitle:'پروژه‌ای در ذهن دارید؟', contactLead:'در تلگرام پیام بدهید؛ گفت‌وگوی پروژه‌ها آنجا انجام می‌شود. با سازنده درخواست پایین، یک پیام اول روشن و ساخت‌یافته آماده کنید و در تلگرام ادامه دهید.'
   },
   about: {
     paragraphs: [
@@ -66,20 +65,6 @@ export default {
     {phase:'ساختن', title:'پروژه‌های منتشرشده و کار فریلنسری', text:'وب‌سایت‌های فروشگاهی، ربات‌های تلگرامی که با سفارش فریلنسری آغاز شدند، ابزارهای متن‌باز و کار گویندگی و تدوین ویدیو.'},
     {phase:'جهت‌گیری', title:'چیزهای کوچک و مفید، پیوسته', text:'چند پروژه کوچک نرم‌افزاری و دیجیتال برای آینده در ذهن دارم؛ ساخته‌شده از کنجکاوی و علاقه به ابزارهای مفید.'}
   ],
-  terminal: {
-    title:'alex@anderson: ~/control-panel', placeholder:'یک دستور بنویسید…', inputLabel:'دستور ترمینال', welcome:'پنل کنترل Alex Anderson. برای دیدن دستورها help را بنویسید.',
-    unknown:'دستور شناخته نشد. help را بنویسید.', cleared:'ترمینال پاک شد.',
-    help:'دستورها: help · whoami · about · skills · projects · services · education · languages · github · contact · clear',
-    whoami:'من علی هستم، اما ترجیح می‌دهم Alex Anderson صدایم کنند؛ سازنده‌ای دیجیتال در زبان، ترجمه، نرم‌افزار و اتوماسیون.',
-    about:'از دوران Windows XP کنجکاوم. ابزارهای کاربردی، ربات و محصول دوزبانه می‌سازم و گویندگی و ترجمه انگلیسی انجام می‌دهم.',
-    skills:'JavaScript، HTML/CSS، Cloudflare Workers، Telegram Bot API، اندروید/Kotlin، WordPress، ابزار شبکه، ترجمه، گویندگی، تدوین ویدیو.',
-    projects:'AlexiRay · PassAnder · AnderX VPN Bot · ربات ناشناس · Automantion Alex · Nexo Gadget · Asannio · ZHE · Asanshekan (در حال توسعه)',
-    services:'گویندگی انگلیسی، تدوین ویدیو، ترجمه، وب‌سایت، ربات و اتوماسیون تلگرام، ابزار کاربردی، یکپارچه‌سازی API، مستندات، راه‌اندازی فنی.',
-    education:'مترجمی زبان انگلیسی — IAU. دیپلم مکاترونیک — هنرستان فنی وحدت.',
-    languages:'فارسی · انگلیسی',
-    github:'https://github.com/alexanderson05',
-    contact:'سریع‌ترین مسیر تلگرام است: https://t.me/alexanderson05 — یا در بخش تماس پایین یک متن درخواست آماده کنید.'
-  },
   contact: {
     githubTitle:'در تلگرام پیام بدهید', githubText:'درخواست‌های پروژه به پنل پیام مستقیم کانال تلگرام من با نشانی ‎@alexanderson05 می‌رود. متن ساخت‌یافته پایین را آماده و کپی کنید و آنجا بفرستید؛ در دسکتاپ یا موبایل. GitHub کد عمومی و تاریخچه پروژه‌ها را نگه می‌دارد.', openGithub:'باز کردن GitHub', openTelegram:'باز کردن تلگرام',
     formTitle:'سازنده درخواست پروژه', formLead:'متن درخواست را کامل کنید، سپس کپی کنید و گفت‌وگو را در تلگرام ادامه دهید. این صفحه استاتیک چیزی ذخیره یا ارسال نمی‌کند.',
