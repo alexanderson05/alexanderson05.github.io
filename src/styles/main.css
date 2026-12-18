@@ -306,3 +306,7 @@ button { cursor:pointer; }
 .project-role strong { color:var(--text); }
 .portfolio-tabs button { padding:11px 18px; }
 @media (max-width:720px){ .language-grid{grid-template-columns:1fr} .hero h1{font-size:clamp(3.2rem,17vw,5.2rem)} }
+
+/* Photo logo */
+img.monogram { object-fit:cover; padding:0; }
+img.ax-core { object-fit:cover; padding:0; }
