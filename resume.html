@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Alex Anderson — Resume</title>
+<meta name="description" content="Resume of Alex Anderson, digital creator working across language, translation, software, and automation.">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800;900&family=Vazirmatn:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+  :root{--violet:#6d28d9;--ink:#171923;--muted:#55586a;--line:#e3def2}
+  *{box-sizing:border-box} body{margin:0;font-family:Inter,Vazirmatn,system-ui,sans-serif;color:var(--ink);background:#f4f2fa}
+  html[lang=fa] body{font-family:Vazirmatn,Inter,system-ui,sans-serif}
+  .page{max-width:820px;margin:32px auto;background:#fff;padding:56px 60px;border-radius:18px;box-shadow:0 24px 60px rgba(23,25,35,.12)}
+  .toolbar{max-width:820px;margin:24px auto 0;display:flex;gap:10px;flex-wrap:wrap}
+  .toolbar a,.toolbar button{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 18px;font-weight:800;color:var(--ink);text-decoration:none;cursor:pointer;font:inherit}
+  .toolbar .primary{background:var(--violet);color:#fff;border-color:var(--violet)}
+  header{border-bottom:3px solid var(--violet);padding-bottom:22px}
+  h1{font-size:2.9rem;margin:0;letter-spacing:-.04em}
+  .role{color:var(--violet);font-weight:800;font-size:1.12rem;margin:6px 0}
+  .contact{color:var(--muted);font-size:.95rem}
+  .contact a{color:var(--muted)}
+  h2{font-size:1.05rem;text-transform:uppercase;letter-spacing:.14em;color:var(--violet);margin:34px 0 12px}
+  p{line-height:1.65} .muted{color:var(--muted)}
+  .item{margin-bottom:16px} .item h3{margin:0 0 2px;font-size:1.08rem} .item .sub{color:var(--muted);font-weight:700;font-size:.92rem}
+  .item p{margin:4px 0 0;color:#33364a}
+  ul{margin:6px 0;padding-inline-start:1.2rem;line-height:1.65}
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:8px 36px}
+  @media(max-width:640px){.page{padding:34px 24px;margin:16px}.cols{grid-template-columns:1fr}h1{font-size:2.2rem}}
+  @media print{body{background:#fff}.toolbar{display:none}.page{box-shadow:none;margin:0;max-width:none;border-radius:0;padding:24px 8px}}
+</style>
+</head>
+<body>
+<div class="toolbar">
+  <a href="./">← alexanderson05.github.io</a>
+  <a href="assets/alex-anderson-resume.pdf" download data-en="Download PDF" data-fa="دانلود PDF">Download PDF</a>
+  <button type="button" onclick="window.print()" data-en="Print" data-fa="چاپ">Print</button>
+  <button type="button" id="lang-toggle">فارسی / English</button>
+</div>
+<main class="page" id="resume"></main>
+<script>
+const content = {
+  en: {
+    dir:'ltr', name:'Alex Anderson', role:'Digital Creator | Language, Translation & Technology',
+    contact:'GitHub: github.com/alexanderson05 · Telegram: t.me/alexanderson05 · Web: alexanderson05.github.io',
+    summaryTitle:'Summary',
+    summary:"I'm Ali, but I prefer to be called Alex Anderson. I work across English language and translation (including voice-over) and technology — software, Telegram bots, websites, and automation — building bilingual digital products where the two meet. Interested in computers since childhood in the Windows XP era; I learn by shipping real projects and documenting them honestly.",
+    eduTitle:'Education',
+    edu:[['English Translation','IAU'],['Mechatronics Diploma','Vahdat Technical School']],
+    langTitle:'Languages', langs:['Persian','English'],
+    servicesTitle:'Freelance Services',
+    services:['English voice-over & narration','Video editing','English–Persian translation & localization','Website development (incl. WordPress/WooCommerce)','Telegram bot development & automation','Small software & digital utilities','API integrations','Technical documentation','Basic technical setup & support'],
+    projectsTitle:'Selected Projects',
+    projects:[
+      ['AlexiRay (open-source, MIT)','Chrome-only V2Ray/Xray & sing-box client routing only Chrome traffic via local SOCKS5. JavaScript, Python, Xray-core, sing-box.'],
+      ['PassAnder (open-source, MIT)','Android password manager with offline encrypted vault and optional self-hosted encrypted sync. Kotlin, Jetpack Compose, SQLCipher.'],
+      ['AnderX VPN Bot (freelance origin, open-source edition)','Self-hosted Telegram bot, Mini App, and web admin for VPN subscription sales. Cloudflare Workers + D1.'],
+      ['Anonymous Bot + Admin Panel (freelance origin)','Anonymous Telegram messaging bot with Mini App inbox and granular-permission admin panel. Cloudflare Workers + D1.'],
+      ['Automantion Alex','Configurable Telegram backup-account auto-reply assistant with FAQ matching. TypeScript, Cloudflare Workers.'],
+      ['Nexo Gadget / Asannio','E-commerce websites (accessories; digital products with WordPress/WooCommerce, custom theme, payment gateway, eNAMAD). Archived/offline.'],
+      ['Asanshekan (in development)','Windows and Android VPN application currently in development.']
+    ],
+    skillsTitle:'Skills',
+    skills:['JavaScript / TypeScript','HTML / CSS / responsive & RTL UI','Telegram Bot API & Mini Apps','Cloudflare Workers & D1','REST APIs & webhooks','Android / Kotlin','WordPress / WooCommerce','Xray / sing-box / V2Ray tooling','Translation & technical writing','Voice-over & video editing']
+  },
+  fa: {
+    dir:'rtl', name:'Alex Anderson', role:'سازنده دیجیتال | زبان، ترجمه و فناوری',
+    contact:'GitHub: github.com/alexanderson05 · Telegram: t.me/alexanderson05 · Web: alexanderson05.github.io',
+    summaryTitle:'خلاصه',
+    summary:'من علی هستم، اما ترجیح می‌دهم Alex Anderson صدایم کنند. در دو حوزه زبان و ترجمه انگلیسی (از جمله گویندگی) و فناوری — نرم‌افزار، ربات تلگرام، وب‌سایت و اتوماسیون — کار می‌کنم و محصولات دیجیتال دوزبانه می‌سازم. از کودکی و دوران Windows XP به کامپیوتر علاقه داشتم؛ با انتشار پروژه‌های واقعی و مستندسازی صادقانه یاد می‌گیرم.',
+    eduTitle:'تحصیلات',
+    edu:[['مترجمی زبان انگلیسی','IAU'],['دیپلم مکاترونیک','هنرستان فنی وحدت']],
+    langTitle:'زبان‌ها', langs:['فارسی','انگلیسی'],
+    servicesTitle:'خدمات فریلنسری',
+    services:['گویندگی و روایت انگلیسی','تدوین ویدیو','ترجمه و بومی‌سازی انگلیسی–فارسی','توسعه وب‌سایت (از جمله WordPress/WooCommerce)','توسعه ربات و اتوماسیون تلگرام','نرم‌افزار کوچک و ابزار دیجیتال','یکپارچه‌سازی API','مستندات فنی','راه‌اندازی و پشتیبانی فنی پایه'],
+    projectsTitle:'پروژه‌های منتخب',
+    projects:[
+      ['AlexiRay (متن‌باز، MIT)','کلاینت V2Ray/Xray و sing-box مخصوص Chrome که فقط ترافیک Chrome را از SOCKS5 محلی عبور می‌دهد.'],
+      ['PassAnder (متن‌باز، MIT)','مدیر رمز عبور اندروید با گاوصندوق رمزنگاری‌شده آفلاین و همگام‌سازی رمزنگاری‌شده اختیاری. Kotlin و Jetpack Compose.'],
+      ['AnderX VPN Bot (ریشه فریلنسری، نسخه متن‌باز)','ربات تلگرام، مینی‌اپ و پنل مدیریت وب برای فروش اشتراک VPN روی Cloudflare Workers و D1.'],
+      ['ربات ناشناس + پنل مدیریت (ریشه فریلنسری)','ربات پیام ناشناس تلگرام با صندوق ورودی مینی‌اپ و پنل مدیریت با دسترسی‌های جزئی.'],
+      ['Automantion Alex','دستیار پاسخ خودکار حساب پشتیبان تلگرام با تطبیق پرسش‌های متداول. TypeScript و Cloudflare Workers.'],
+      ['Nexo Gadget / Asannio','وب‌سایت‌های فروشگاهی (لوازم جانبی؛ محصولات دیجیتال با WordPress/WooCommerce، قالب سفارشی، درگاه پرداخت و نماد اعتماد). بایگانی‌شده/آفلاین.'],
+      ['Asanshekan (در حال توسعه)','برنامه VPN برای Windows و Android در حال توسعه.']
+    ],
+    skillsTitle:'مهارت‌ها',
+    skills:['JavaScript / TypeScript','HTML / CSS و رابط واکنش‌گرا و راست‌به‌چپ','Telegram Bot API و مینی‌اپ','Cloudflare Workers و D1','REST API و وب‌هوک','اندروید / Kotlin','WordPress / WooCommerce','ابزارهای Xray / sing-box / V2Ray','ترجمه و نگارش فنی','گویندگی و تدوین ویدیو']
+  }
+};
+let lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('alex-anderson-language') || 'fa';
+if (!content[lang]) lang = 'fa';
+function render() {
+  const c = content[lang];
+  document.documentElement.lang = lang;
+  document.documentElement.dir = c.dir;
+  document.title = c.name + ' — Resume';
+  document.querySelectorAll('[data-en]').forEach(el => el.textContent = el.dataset[lang]);
+  document.getElementById('resume').innerHTML = `
+    <header><h1 dir="ltr">${c.name}</h1><p class="role">${c.role}</p><p class="contact" dir="ltr">${c.contact}</p></header>
+    <h2>${c.summaryTitle}</h2><p>${c.summary}</p>
+    <h2>${c.eduTitle}</h2>${c.edu.map(([t,i])=>`<div class="item"><h3>${t}</h3><div class="sub">${i}</div></div>`).join('')}
+    <h2>${c.langTitle}</h2><p>${c.langs.join(' · ')}</p>
+    <h2>${c.servicesTitle}</h2><ul class="cols">${c.services.map(s=>`<li>${s}</li>`).join('')}</ul>
+    <h2>${c.projectsTitle}</h2>${c.projects.map(([t,d])=>`<div class="item"><h3>${t}</h3><p>${d}</p></div>`).join('')}
+    <h2>${c.skillsTitle}</h2><ul class="cols">${c.skills.map(s=>`<li>${s}</li>`).join('')}</ul>`;
+}
+document.getElementById('lang-toggle').addEventListener('click', () => { lang = lang === 'fa' ? 'en' : 'fa'; localStorage.setItem('alex-anderson-language', lang); render(); });
+render();
+</script>
+</body>
+</html>

@@ -1,25 +1,25 @@
 <!doctype html>
-<html lang="en" dir="ltr" data-theme="dark">
+<html lang="fa" dir="rtl" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Alex Project — Independent Digital Creator, Software & Automation</title>
-  <meta name="description" content="Personal website of Alex Project: biography, education, languages, freelance services, software projects, automation, translation, and collaboration.">
-  <meta name="author" content="Alex Project">
+  <title>Alex Anderson — Digital Creator | Language, Translation & Technology</title>
+  <meta name="description" content="Personal website of Alex Anderson: biography, education, freelance services, software projects, Telegram bots, websites, English voice-over, translation, and automation.">
+  <meta name="author" content="Alex Anderson">
   <meta name="theme-color" content="#111318">
   <link rel="canonical" href="https://alexanderson05.github.io/">
   <link rel="alternate" hreflang="en" href="https://alexanderson05.github.io/?lang=en">
   <link rel="alternate" hreflang="fa" href="https://alexanderson05.github.io/?lang=fa">
   <link rel="alternate" hreflang="x-default" href="https://alexanderson05.github.io/">
   <meta property="og:type" content="website">
-  <meta property="og:site_name" content="Alex Project">
-  <meta property="og:title" content="Alex Project — Independent Digital Creator">
-  <meta property="og:description" content="Biography, freelance services, software projects, automation, translation, and collaboration.">
+  <meta property="og:site_name" content="Alex Anderson">
+  <meta property="og:title" content="Alex Anderson — Digital Creator">
+  <meta property="og:description" content="Language, translation & technology: biography, freelance services, projects, and collaboration.">
   <meta property="og:url" content="https://alexanderson05.github.io/">
   <meta property="og:image" content="https://alexanderson05.github.io/assets/og-cover.png">
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Alex Project — Independent Digital Creator">
-  <meta name="twitter:description" content="Software & automation, technology, translation, and freelance services.">
+  <meta name="twitter:title" content="Alex Anderson — Digital Creator">
+  <meta name="twitter:description" content="Language, translation & technology — software, bots, websites, voice-over.">
   <meta name="twitter:image" content="https://alexanderson05.github.io/assets/og-cover.png">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="manifest" href="site.webmanifest">
@@ -30,8 +30,8 @@
   <script>
     (() => {
       try {
-        const theme = localStorage.getItem('alex-project-theme');
-        const lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('alex-project-language') || 'en';
+        const theme = localStorage.getItem('alex-anderson-theme') || localStorage.getItem('alex-project-theme');
+        const lang = new URLSearchParams(location.search).get('lang') || localStorage.getItem('alex-anderson-language') || localStorage.getItem('alex-project-language') || 'fa';
         if (theme) document.documentElement.dataset.theme = theme;
         if (['en','fa'].includes(lang)) {
           document.documentElement.lang = lang;
@@ -41,7 +41,7 @@
     })();
   </script>
   <script type="application/ld+json">
-  {"@context":"https://schema.org","@type":"Person","name":"Alex Project","url":"https://alexanderson05.github.io/","sameAs":["https://github.com/alexanderson05"],"jobTitle":"Independent Digital Creator","knowsLanguage":["fa","en"],"alumniOf":{"@type":"CollegeOrUniversity","name":"Islamic Azad University, Tabriz"}}
+  {"@context":"https://schema.org","@type":"Person","name":"Alex Anderson","url":"https://alexanderson05.github.io/","sameAs":["https://github.com/alexanderson05","https://t.me/alexanderson05"],"jobTitle":"Digital Creator","knowsLanguage":["fa","en"],"alumniOf":[{"@type":"CollegeOrUniversity","name":"IAU"},{"@type":"EducationalOrganization","name":"Vahdat Technical School"}]}
   </script>
 </head>
 <body>
@@ -49,9 +49,9 @@
   <div class="ambient" aria-hidden="true"><span></span><span></span><span></span></div>
 
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="Alex Project home">
-      <span class="monogram" aria-hidden="true"><svg viewBox="0 0 64 64" role="img"><path d="M12 50 27 14h8l15 36h-9l-3.4-8.6H26.4L23 50H12Zm17.2-16h5.6L32 26.8 29.2 34Z"/><path class="monogram-x" d="m43 18 9 10-9 10M52 18l-9 10 9 10"/></svg></span>
-      <span class="brand-text"><strong>Alex Project</strong><small>AX · Digital Creator</small></span>
+    <a class="brand" href="#home" aria-label="Alex Anderson home">
+      <span class="monogram" aria-hidden="true">AA</span>
+      <span class="brand-text"><strong>Alex Anderson</strong><small>Language × Technology</small></span>
     </a>
 
     <nav class="main-nav" id="main-nav" aria-label="Primary">
@@ -78,29 +78,31 @@
   <main id="main">
     <section class="hero section" id="home" aria-labelledby="hero-title">
       <div class="hero-copy reveal">
-        <p class="eyebrow"><span class="status-dot"></span><span data-i18n="hero.eyebrow">Independent digital creator</span></p>
-        <h1 id="hero-title" dir="ltr"><span data-i18n="hero.titleA">Alex</span> <em data-i18n="hero.titleB">Project</em></h1>
-        <p class="hero-role" data-i18n="hero.role">Software & Automation · Technology · Translation · Freelance Services</p>
+        <p class="eyebrow"><span class="status-dot"></span><span data-i18n="hero.eyebrow">Digital creator · Language × Technology</span></p>
+        <h1 id="hero-title" dir="ltr"><span data-i18n="hero.titleA">Alex</span> <em data-i18n="hero.titleB">Anderson</em></h1>
+        <p class="hero-role" data-i18n="hero.role">Digital Creator | Language, Translation & Technology</p>
         <p class="hero-intro" data-i18n="hero.intro"></p>
         <p class="hero-statement" data-i18n="hero.statement"></p>
         <div class="hero-actions">
           <a class="button primary" href="#about" data-i18n="hero.aboutCta">About me</a>
           <a class="button" href="#portfolio" data-i18n="hero.portfolioCta">Explore portfolio</a>
           <a class="button" href="#services" data-i18n="hero.servicesCta">Freelance services</a>
+          <a class="button" href="https://t.me/alexanderson05" target="_blank" rel="noreferrer"><span aria-hidden="true">✈</span> <span data-i18n="hero.telegramCta">Message on Telegram</span></a>
+          <a class="button ghost" href="assets/alex-anderson-resume.pdf" download><span aria-hidden="true">↓</span> <span data-i18n="hero.resumeCta">Resume (PDF)</span></a>
           <a class="button ghost" href="https://github.com/alexanderson05" target="_blank" rel="noreferrer"><span aria-hidden="true">◆</span> <span data-i18n="hero.githubCta">GitHub profile</span></a>
         </div>
         <p class="availability"><span aria-hidden="true">●</span> <span data-i18n="hero.availability"></span></p>
       </div>
 
-      <aside class="hero-panel reveal" aria-label="Alex Project profile summary">
+      <aside class="hero-panel reveal" aria-label="Alex Anderson profile summary">
         <div class="orbit-card">
           <div class="orbit orbit-one" aria-hidden="true"></div>
           <div class="orbit orbit-two" aria-hidden="true"></div>
-          <div class="ax-core" aria-hidden="true">AX</div>
+          <div class="ax-core" aria-hidden="true">AA</div>
           <span class="orbit-chip chip-a">EN · FA</span>
-          <span class="orbit-chip chip-b">Workers</span>
+          <span class="orbit-chip chip-b">Voice</span>
           <span class="orbit-chip chip-c">Telegram</span>
-          <span class="orbit-chip chip-d">Xray</span>
+          <span class="orbit-chip chip-d">Code</span>
         </div>
         <div class="focus-card">
           <p class="mini-label" data-i18n="hero.focusLabel">Current focus</p>
@@ -118,7 +120,7 @@
       </aside>
     </section>
 
-    <div class="marquee" aria-hidden="true"><div>SOFTWARE ✦ AUTOMATION ✦ TRANSLATION ✦ TELEGRAM ✦ CLOUDFLARE ✦ ANDROID ✦ NETWORKING ✦ DOCUMENTATION ✦ SOFTWARE ✦ AUTOMATION ✦ TRANSLATION ✦ TELEGRAM ✦ CLOUDFLARE ✦ ANDROID ✦ NETWORKING ✦ DOCUMENTATION ✦</div></div>
+    <div class="marquee" aria-hidden="true"><div>LANGUAGE ✦ TRANSLATION ✦ VOICE-OVER ✦ SOFTWARE ✦ TELEGRAM BOTS ✦ WEBSITES ✦ AUTOMATION ✦ VIDEO ✦ LANGUAGE ✦ TRANSLATION ✦ VOICE-OVER ✦ SOFTWARE ✦ TELEGRAM BOTS ✦ WEBSITES ✦ AUTOMATION ✦ VIDEO ✦</div></div>
 
     <section class="section" id="about" aria-labelledby="about-title">
       <div class="section-heading reveal">
@@ -140,8 +142,7 @@
         <article class="education-card reveal">
           <p class="mini-label" data-i18n="sections.educationKicker"></p>
           <h3 data-i18n="sections.educationTitle"></h3>
-          <p class="institution" data-i18n="sections.educationInstitution"></p>
-          <p data-i18n="sections.educationText"></p>
+          <div id="education-list"></div>
         </article>
         <article class="languages-card reveal">
           <p class="mini-label" data-i18n="sections.languagesKicker"></p>
@@ -171,12 +172,13 @@
       </div>
       <div class="portfolio-tabs reveal" role="tablist" aria-label="Portfolio categories">
         <button type="button" role="tab" data-portfolio-tab="personal" aria-selected="true"></button>
-        <button type="button" role="tab" data-portfolio-tab="client" aria-selected="false"></button>
-        <button type="button" role="tab" data-portfolio-tab="collaborations" aria-selected="false"></button>
+        <button type="button" role="tab" data-portfolio-tab="freelance" aria-selected="false"></button>
+        <button type="button" role="tab" data-portfolio-tab="websites" aria-selected="false"></button>
+        <button type="button" role="tab" data-portfolio-tab="opensource" aria-selected="false"></button>
+        <button type="button" role="tab" data-portfolio-tab="development" aria-selected="false"></button>
       </div>
       <div class="filter-bar reveal" id="project-filters" role="group" aria-label="Project filters"></div>
-      <div id="portfolio-panels">
-        <div class="card-grid projects-grid" id="personal-projects" role="tabpanel"></div>
+      <div class="card-grid projects-grid" id="portfolio-grid" role="tabpanel"></div>
         <div id="client-projects" role="tabpanel" hidden></div>
         <div id="collaboration-projects" role="tabpanel" hidden></div>
       </div>
@@ -217,12 +219,12 @@
         <div class="terminal-topbar">
           <span class="window-dots" aria-hidden="true"><i></i><i></i><i></i></span>
           <strong data-i18n="terminal.title"></strong>
-          <span class="terminal-badge">AX-OS</span>
+          <span class="terminal-badge">AA-OS</span>
         </div>
         <div class="terminal-output" id="terminal-output" aria-live="polite" aria-label="Terminal output"></div>
         <form class="terminal-form" id="terminal-form">
           <label class="sr-only" for="terminal-input" data-i18n="terminal.inputLabel"></label>
-          <span class="terminal-prompt" aria-hidden="true">alex@project:~$</span>
+          <span class="terminal-prompt" aria-hidden="true">alex@anderson:~$</span>
           <input id="terminal-input" name="command" autocomplete="off" autocapitalize="none" spellcheck="false">
           <button type="submit" aria-label="Run command">↵</button>
         </form>
@@ -246,7 +248,7 @@
             <a class="button" href="https://t.me/alexanderson05" target="_blank" rel="noreferrer" data-i18n="contact.openTelegram"></a>
           </div>
           <div class="contact-meta">
-            <span>Alex Project</span>
+            <span>Alex Anderson</span>
             <span>@alexanderson05</span>
             <span>EN · FA</span>
           </div>
@@ -308,6 +310,7 @@
             <button class="button primary" type="submit" data-i18n="contact.submit"></button>
             <button class="button" type="button" id="copy-brief" disabled data-i18n="contact.copy"></button>
             <button class="button" type="button" id="download-brief" disabled data-i18n="contact.download"></button>
+            <button class="button" type="button" id="telegram-brief" disabled data-i18n="contact.sendTelegram"></button>
           </div>
           <p class="form-status" id="form-status" aria-live="polite"></p>
           <label class="sr-only" for="brief-output">Inquiry brief</label>
@@ -319,19 +322,21 @@
 
   <footer class="site-footer">
     <div>
-      <strong>Alex Project</strong>
+      <strong>Alex Anderson</strong>
       <p data-i18n="footer.text"></p>
     </div>
     <nav aria-label="Footer">
       <a href="https://github.com/alexanderson05" target="_blank" rel="noreferrer">GitHub</a>
       <a href="https://github.com/alexanderson05/alexanderson05.github.io" target="_blank" rel="noreferrer" data-i18n="footer.source"></a>
+      <a href="assets/alex-anderson-resume.pdf" download data-i18n="footer.resume"></a>
+      <a href="https://t.me/alexanderson05" target="_blank" rel="noreferrer">Telegram</a>
       <a href="#home" data-i18n="footer.top"></a>
     </nav>
     <p id="copyright"></p>
   </footer>
 
   <a class="back-to-top" href="#home" id="back-to-top" aria-label="Back to top">↑</a>
-  <noscript><div class="noscript">Alex Project — Independent Digital Creator. Enable JavaScript for the full trilingual interactive website, or visit github.com/alexanderson05.</div></noscript>
+  <noscript><div class="noscript">Alex Anderson — Digital Creator. Enable JavaScript for the full trilingual interactive website, or visit github.com/alexanderson05.</div></noscript>
   <script type="module" src="src/scripts/app.js"></script>
 </body>
 </html>

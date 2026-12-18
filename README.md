@@ -1,27 +1,27 @@
-# Alex Project — Personal Website
+# Alex Anderson — Personal Website
 
-A complete, premium personal website for **Alex Project**: biography, education, languages, freelance services, personal projects, client-work and collaboration sections, skills, interests, an interactive terminal, and a project inquiry builder.
+Personal portfolio of **Alex Anderson** — Digital Creator | Language, Translation & Technology: biography, education, freelance services (English voice-over, video editing, translation, websites, Telegram bots), categorized portfolio, skills, an interactive terminal, a Telegram inquiry builder, and a printable resume with PDF download.
 
 - **Live site:** https://alexanderson05.github.io/
 - **GitHub:** https://github.com/alexanderson05
 - **Public Telegram:** https://t.me/alexanderson05
-- **Languages:** English, Persian (RTL)
+- **Languages:** Persian (default, RTL), English
 - **Themes:** Dark graphite/violet and light violet/silver
 - **Stack:** Semantic HTML, modern CSS, vanilla JavaScript modules, Node.js tests, GitHub Actions, GitHub Pages
 
 ## What is included
 
-- Editorial hero with original AX monogram and live public GitHub statistics with verified fallback values
+- Editorial hero with original AA monogram and live public GitHub statistics with verified fallback values
 - Personal biography, education, languages, values, and experience path
-- Eight honestly classified freelance service categories with scope, deliverables, skills, related work, and inquiry links
-- Separate personal projects, freelance/client work, and collaborations
-- Verified personal projects: AlexiRay, AnderX VPN Bot, PassAnder, Automantion Alex, Anonymous Bot + Admin Panel, Kollbarbot Discord, Asanshekan, and ZHE / ژ
+- Ten honestly classified freelance service categories with scope, deliverables, skills, related work, and inquiry links
+- Separate categories: Personal Projects, Freelance Work, Websites & Digital Projects, Open-Source Projects, In Development — with real repository screenshots where available
+- Projects include AlexiRay, PassAnder, AnderX VPN Bot, Anonymous Bot + Admin Panel, Automantion Alex, Kollbarbot Discord, Nexo Gadget, Asannio, ZHE / ژ, and Asanshekan (in development)
 - Skills grouped by demonstrated experience, working knowledge, familiarity, and learning — no invented percentages
 - Personal interests and personality section
 - Simulated terminal: `help`, `whoami`, `about`, `skills`, `projects`, `services`, `education`, `languages`, `github`, `contact`, `clear`
-- Project inquiry builder with validation, localized errors, honeypot/timing spam checks, copy, and `.txt` download
+- Project inquiry builder with validation, localized errors, honeypot/timing spam checks, copy, `.txt` download, and copy-and-open-Telegram
 - Persistent language and theme preferences
-- Responsive navigation, keyboard focus states, reduced-motion support, print-friendly CV layout, back-to-top, and custom 404
+- Responsive navigation, keyboard focus states, reduced-motion support, printable resume page (`resume.html`) and PDF download, back-to-top, and custom 404
 - SEO metadata, canonical/hreflang links, Open Graph/Twitter cards, JSON-LD, favicon, web manifest, sitemap, and robots.txt
 - No analytics or tracking scripts
 
