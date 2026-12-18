@@ -88,7 +88,6 @@ button { cursor:pointer; }
 .availability { color:var(--muted); margin-top:22px; }
 .availability span:first-child { color:var(--teal); }
 .hero-panel { display:grid; gap:16px; }
-.orbit-card,.focus-card,.stats-card,.prose-card,.profile-card,.education-card,.languages-card,.service-card,.project-card,.skill-card,.interest-card,.contact-card,.inquiry-form,.terminal-card,.empty-state {
   background:color-mix(in srgb,var(--surface) 92%,transparent); border:1px solid var(--border); border-radius:var(--radius); box-shadow:var(--shadow);
 }
 .orbit-card { position:relative; min-height:330px; overflow:hidden; display:grid; place-items:center;
@@ -143,7 +142,6 @@ button { cursor:pointer; }
 .language-card p { color:var(--muted); margin:0; font-size:.94rem; }
 
 .filter-bar,.portfolio-tabs { display:flex; flex-wrap:wrap; gap:9px; margin-bottom:24px; }
-.filter-bar button,.portfolio-tabs button,.terminal-commands button {
   border:1px solid var(--border); background:var(--surface); color:var(--muted); border-radius:999px; padding:9px 15px; font-weight:800;
 }
 .filter-bar button[aria-pressed="true"],.portfolio-tabs button[aria-selected="true"] { background:var(--violet); border-color:var(--violet); color:white; }
@@ -187,24 +185,9 @@ button { cursor:pointer; }
 .interest-card { min-height:220px; }
 .interest-card .card-icon { font-family:Inter,Vazirmatn,sans-serif; font-size:1.5rem; }
 
-.terminal-card { overflow:hidden; background:#0c0e14; color:#e9e7f0; border-color:rgba(139,92,246,.35); }
-.terminal-topbar { display:flex; align-items:center; gap:16px; padding:15px 20px; border-bottom:1px solid rgba(255,255,255,.1); background:#151720; }
 .window-dots { display:flex; gap:7px; }
 .window-dots i { width:11px; height:11px; border-radius:50%; background:#ff5f57; }
 .window-dots i:nth-child(2){background:#febc2e}.window-dots i:nth-child(3){background:#28c840}
-.terminal-topbar strong { font-family:"JetBrains Mono",monospace; font-size:.88rem; }
-.terminal-badge { margin-inline-start:auto; color:var(--teal); border:1px solid rgba(34,211,197,.4); padding:3px 9px; border-radius:999px; font:700 .72rem "JetBrains Mono",monospace; }
-.terminal-output { min-height:300px; max-height:460px; overflow:auto; padding:24px; font-family:"JetBrains Mono",monospace; font-size:.94rem; direction:ltr; text-align:left; }
-.terminal-line { white-space:pre-wrap; overflow-wrap:anywhere; margin:0 0 10px; }
-.terminal-line.command { color:#c4b5fd; }
-.terminal-line.response { color:#d6d3e5; }
-.terminal-line.system { color:var(--teal); }
-.terminal-form { display:flex; align-items:center; gap:12px; padding:16px 20px; border-top:1px solid rgba(255,255,255,.1); direction:ltr; }
-.terminal-prompt { color:var(--teal); font-family:"JetBrains Mono",monospace; font-weight:700; white-space:nowrap; }
-.terminal-form input { flex:1; min-width:0; background:transparent; border:0; color:white; font-family:"JetBrains Mono",monospace; outline:none; }
-.terminal-form button { width:42px; height:42px; border-radius:12px; border:1px solid rgba(255,255,255,.16); background:var(--violet); color:white; font-weight:900; }
-.terminal-commands { display:flex; flex-wrap:wrap; gap:8px; padding:0 20px 20px; direction:ltr; }
-.terminal-commands button { background:#1b1d26; color:#c4b5fd; border-color:rgba(255,255,255,.12); padding:7px 12px; font-family:"JetBrains Mono",monospace; font-size:.82rem; }
 
 .contact-grid { display:grid; grid-template-columns:.72fr 1.28fr; gap:22px; align-items:start; }
 .contact-card,.inquiry-form { padding:clamp(26px,4vw,42px); }
@@ -279,8 +262,6 @@ button { cursor:pointer; }
   .stats-grid div { border-inline-end:0; border-bottom:1px solid var(--border); padding-bottom:12px; }
   .language-grid,.services-grid,.projects-grid,.skills-grid,.interests-grid,.form-grid { grid-template-columns:1fr; }
   .profile-card dl div { grid-template-columns:1fr; gap:2px; }
-  .terminal-output { padding:18px; min-height:260px; }
-  .terminal-prompt { font-size:.82rem; }
   .site-footer { grid-template-columns:1fr; }
   .form-actions .button { flex:1 1 100%; }
 }
@@ -296,7 +277,6 @@ button { cursor:pointer; }
 @media print {
   :root { --bg:#fff; --bg-soft:#fff; --surface:#fff; --surface-2:#f3f0fa; --text:#111318; --muted:#444; --border:#ccc; --shadow:none; }
   body { background:white; }
-  .ambient,.site-header,.marquee,.hero-panel,.filter-bar,.portfolio-tabs,.terminal-card,.inquiry-form,.back-to-top,.hero-actions,.availability { display:none !important; }
   .section { width:100%; padding:28px 0; }
   .hero { min-height:auto; display:block; padding-top:10px; }
   .hero h1 { font-size:4rem; }
