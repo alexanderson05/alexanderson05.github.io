@@ -49,7 +49,7 @@ button { cursor:pointer; }
   border-bottom:1px solid var(--border);
 }
 .brand { display:flex; align-items:center; gap:12px; text-decoration:none; min-width:max-content; }
-.monogram { width:48px; height:48px; display:grid; place-items:center; border-radius:15px;
+.monogram { width:48px; height:48px; display:grid; place-items:center; border-radius:15px; color:white; font-weight:900; letter-spacing:-.06em; font-size:1.05rem;
   background:linear-gradient(145deg,var(--violet),var(--violet-deep)); box-shadow:0 12px 30px rgba(109,40,217,.35); }
 .monogram svg { width:34px; height:34px; fill:white; overflow:visible; }
 .monogram-x { fill:none; stroke:var(--teal); stroke-width:5; stroke-linecap:round; stroke-linejoin:round; }
@@ -305,3 +305,24 @@ button { cursor:pointer; }
   .service-card,.project-card,.skill-card,.interest-card,.prose-card,.profile-card,.education-card,.languages-card { break-inside:avoid; box-shadow:none; }
   a { text-decoration:none; }
 }
+
+/* Alex Anderson revision */
+.hero h1 { font-size:clamp(3.6rem,9vw,8rem); }
+.education-item { padding:16px 0; border-top:1px solid var(--border); }
+.education-item:first-of-type { border-top:0; }
+.education-item h4 { margin:0; font-size:1.3rem; letter-spacing:-.02em; }
+.education-item .institution { margin:2px 0 6px; }
+.education-item p:last-child { color:var(--muted); margin:0; }
+.language-grid { grid-template-columns:repeat(2,1fr); }
+.project-card { padding:0; display:flex; flex-direction:column; }
+.project-media { margin:0; aspect-ratio:16/10; overflow:hidden; background:linear-gradient(150deg,rgba(139,92,246,.28),rgba(34,211,197,.10)),var(--surface-2); display:grid; place-items:center; }
+.project-media img { width:100%; height:100%; object-fit:cover; object-position:top center; display:block; transition:transform .5s ease; }
+.project-card:hover .project-media img { transform:scale(1.04); }
+.project-media.is-logo img { object-fit:contain; padding:34px; }
+.project-media.is-graphic span { font:900 3.4rem "JetBrains Mono",monospace; color:var(--violet); opacity:.85; }
+.project-body { padding:24px 26px 28px; display:flex; flex-direction:column; flex:1; }
+.project-body .card-link { margin-top:auto; padding-top:20px; }
+.project-role { font-size:.92rem; }
+.project-role strong { color:var(--text); }
+.portfolio-tabs button { padding:11px 18px; }
+@media (max-width:720px){ .language-grid{grid-template-columns:1fr} .hero h1{font-size:clamp(3.2rem,17vw,5.2rem)} }
