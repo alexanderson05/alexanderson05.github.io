@@ -1,6 +1,6 @@
 # Alex Anderson — Personal Website
 
-Personal portfolio of **Alex Anderson** — Digital Creator | Language, Translation & Technology: biography, education, freelance services (English voice-over, video editing, translation, websites, Telegram bots), categorized portfolio, skills, an interactive terminal, a Telegram inquiry builder, and a printable resume with PDF download.
+Personal portfolio of **Alex Anderson** — Digital Creator | Language, Translation & Technology: biography, education, freelance services (English voice-over, video editing, translation, websites, Telegram bots), categorized portfolio, skills, a Telegram inquiry builder, and a printable resume with PDF download.
 
 - **Live site:** https://alexanderson05.github.io/
 - **GitHub:** https://github.com/alexanderson05
@@ -18,7 +18,6 @@ Personal portfolio of **Alex Anderson** — Digital Creator | Language, Translat
 - Projects include AlexiRay, PassAnder, AnderX VPN Bot, Anonymous Bot + Admin Panel, Automantion Alex, Kollbarbot Discord, Nexo Gadget, Asannio, ZHE / ژ, and Asanshekan (in development)
 - Skills grouped by demonstrated experience, working knowledge, familiarity, and learning — no invented percentages
 - Personal interests and personality section
-- Simulated terminal: `help`, `whoami`, `about`, `skills`, `projects`, `services`, `education`, `languages`, `github`, `contact`, `clear`
 - Project inquiry builder with validation, localized errors, honeypot/timing spam checks, copy, `.txt` download, and copy-and-open-Telegram
 - Persistent language and theme preferences
 - Responsive navigation, keyboard focus states, reduced-motion support, printable resume page (`resume.html`) and PDF download, back-to-top, and custom 404
@@ -65,7 +64,7 @@ Content is separated from presentation:
 - `src/locales/en.js` — English interface and long-form copy
 - `src/locales/fa.js` — Persian interface and long-form copy
 - `src/scripts/app.js` — rendering and interactions
-- `src/scripts/core.js` — testable validation, terminal, and brief logic
+- `src/scripts/core.js` — testable validation and brief logic
 - `src/styles/main.css` — design tokens, responsive layout, themes, print styles
 
 To add a project, append an object to `projects`, `clientProjects`, or `collaborations` in `src/data/content.js` with English and Persian title/status/description/highlights. To add a service, append to `services` and classify it as `practical`, `available`, `complementary`, or `development`.
@@ -99,7 +98,7 @@ Public facts were checked against the GitHub profile and repositories on 2026-12
 - Skip link
 - Visible focus states
 - Labelled form fields and error messages
-- Keyboard-operable navigation, filters, tabs, terminal history, and form
+- Keyboard-operable navigation, filters, tabs, and form
 - RTL Persian layout
 - Reduced-motion support
 - Print stylesheet
