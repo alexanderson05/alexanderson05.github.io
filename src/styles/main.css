@@ -12,6 +12,7 @@ html[data-theme="light"] {
   --shadow:0 24px 60px rgba(72,45,130,.14); color-scheme:light;
 }
 * { box-sizing:border-box; }
+[hidden] { display:none !important; }
 html { scroll-behavior:smooth; scroll-padding-top:calc(var(--header) + 18px); overflow-x:clip; }
 body {
   margin:0; background:var(--bg); color:var(--text);
