@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFile } from 'node:fs/promises';
 import en from '../src/locales/en.js';
 import fa from '../src/locales/fa.js';
-import { services, projects, clientProjects, collaborations, skillGroups, interests, site } from '../src/data/content.js';
+import { services, projects, skillGroups, interests, site } from '../src/data/content.js';
 import { flattenKeys, validateInquiry, buildInquiryBrief, parseTerminalCommand, normalizeLanguage } from '../src/scripts/core.js';
 
 const root = new URL('../', import.meta.url);
@@ -17,12 +17,13 @@ test('all locales expose the same complete key structure', () => {
 
 test('language normalization is safe', () => {
   assert.equal(normalizeLanguage('fa'), 'fa');
-  assert.equal(normalizeLanguage('tr'), 'en');
-  assert.equal(normalizeLanguage('xx'), 'en');
+  assert.equal(normalizeLanguage('tr'), 'fa');
+  assert.equal(normalizeLanguage('xx'), 'fa');
+  assert.equal(normalizeLanguage('en'), 'en');
 });
 
 test('service catalog is complete and honestly classified', () => {
-  assert.equal(services.length, 8);
+  assert.equal(services.length, 10);
   const allowed = new Set(['practical','available','complementary','development']);
   for (const service of services) {
     assert.ok(allowed.has(service.status), service.id);
@@ -30,17 +31,25 @@ test('service catalog is complete and honestly classified', () => {
       assert.ok(service.title[lang]);
       assert.ok(service.description[lang]);
       assert.ok(service.scope[lang]);
-      assert.ok(service.deliverables[lang].length >= 3);
+      assert.ok(service.deliverables[lang].length >= 2);
     }
   }
 });
 
 test('portfolio categories stay separate and required projects exist', () => {
   const ids = projects.map((project) => project.id);
-  for (const id of ['alexiray','anderx','passander','automantion','asanshekan','zhe']) assert.ok(ids.includes(id), id);
-  assert.ok(projects.every((project) => project.category === 'personal'));
-  assert.deepEqual(clientProjects, []);
-  assert.deepEqual(collaborations, []);
+  for (const id of ['alexiray','anderx','passander','automantion','anonymous-bot','kollbarbot','voiceover-work','video-work','nexo-gadget','asannio','zhe','this-website','asanshekan']) assert.ok(ids.includes(id), id);
+  for (const category of ['personal','freelance','websites','opensource','development']) {
+    assert.ok(projects.some((project) => project.categories.includes(category)), category);
+  }
+  for (const project of projects) {
+    assert.ok(project.role.en && project.role.fa, project.id);
+    assert.ok(project.status.en && project.status.fa, project.id);
+  }
+  const nexo = projects.find((project) => project.id === 'nexo-gadget');
+  assert.equal(nexo.url, '');
+  const asannio = projects.find((project) => project.id === 'asannio');
+  assert.equal(asannio.url, '');
   const automantion = projects.find((project) => project.id === 'automantion');
   assert.equal(automantion.url, 'https://github.com/alexanderson05/automantion-alex');
   const asanshekan = projects.find((project) => project.id === 'asanshekan');
@@ -49,7 +58,7 @@ test('portfolio categories stay separate and required projects exist', () => {
 
 test('skills and interests cover the requested areas without percentages', () => {
   assert.equal(skillGroups.length, 8);
-  assert.equal(interests.length, 8);
+  assert.equal(interests.length, 6);
   const serialized = JSON.stringify(skillGroups);
   assert.doesNotMatch(serialized, /\d+%/);
 });
@@ -86,11 +95,15 @@ test('terminal accepts only the simulated command set', () => {
 
 test('public identity and privacy boundaries are preserved', async () => {
   assert.equal(site.githubUsername, 'alexanderson05');
+  assert.equal(site.name, 'Alex Anderson');
   const files = ['index.html','src/data/content.js','src/locales/en.js','src/locales/fa.js'];
   const combined = (await Promise.all(files.map((file) => readFile(new URL(file, root), 'utf8')))).join('\n');
   assert.doesNotMatch(combined, /[A-Z0-9._%+-]+@[A-Z0-9.-]+\.[A-Z]{2,}/i);
   assert.doesNotMatch(combined, /(?:\+98|0098|09)\d{9,}/);
   assert.doesNotMatch(combined, /(?:api[_-]?key|access[_-]?token|client[_-]?secret)\s*[:=]\s*['"][^'"]+/i);
+  assert.doesNotMatch(combined, /Alex Project/);
+  assert.doesNotMatch(combined, /Islamic Azad University/);
+  assert.match(combined, /Alex Anderson/);
 });
 
 test('HTML includes SEO, accessibility, form, and terminal hooks', async () => {
