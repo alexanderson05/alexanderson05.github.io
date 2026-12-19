@@ -26,7 +26,7 @@ export default {
     ],
     languagesKicker:'Languages', languagesTitle:'Two languages, two ways of seeing.', languagesLead:'No invented certificates or levels — just how each language fits into my life and work.',
     servicesKicker:'02 · Freelance', servicesTitle:'Services built around real work.', servicesLead:'Each service is classified honestly by demonstrated experience. It is not a claim of seniority or expertise in everything.',
-    portfolioKicker:'03 · Portfolio', portfolioTitle:'Real work, kept in its real category.', portfolioLead:'Personal projects, freelance work, websites, open-source, and work in development are shown separately — nothing is relabelled.',
+    portfolioKicker:'03 · Portfolio', portfolioTitle:'Real work, kept in its real category.', reviewsTitle:'Employer reviews on Karlancer', reviewsLead:'Completed Karlancer projects and the reviews employers left for them — all five stars.', portfolioLead:'Personal projects, freelance work, websites, open-source, and work in development are shown separately — nothing is relabelled.',
     skillsKicker:'04 · Skills', skillsTitle:'What I use, and how confidently I use it.', skillsLead:'No percentages or decorative progress bars — demonstrated experience, working knowledge, familiarity, and active learning.',
     timelineTitle:'Experience path', timelineLead:'A direction of travel, not an invented employment history.',
     interestsKicker:'05 · Personality', interestsTitle:'The interests behind the interface.', interestsLead:'Technology is only one part of the picture.',
