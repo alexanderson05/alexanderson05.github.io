@@ -136,7 +136,7 @@ export const projects = [
     title:{en:'English Voice-Over Work',fa:'کار گویندگی انگلیسی'},
     status:{en:'Freelance work · completed',fa:'کار فریلنسری · انجام‌شده'},
     role:{en:'Voice-over artist',fa:'گوینده'},
-    description:{en:'Freelance English voice-over for short texts, delivered through a freelance platform. Recordings belong to the clients, so no audio samples are published here yet.',fa:'گویندگی انگلیسی فریلنسری برای متن‌های کوتاه، تحویل‌شده از طریق پلتفرم فریلنسری. ضبط‌ها متعلق به مشتریان است و هنوز نمونه صوتی اینجا منتشر نشده است.'},
+    description:{en:'Freelance English voice-over for short texts, completed on Karlancer with a 5-star employer review. Recordings belong to the clients, so no audio samples are published here yet.',fa:'گویندگی انگلیسی فریلنسری برای متن‌های کوتاه، انجام‌شده در کارلنسر با نظر پنج‌ستاره کارفرما. ضبط‌ها متعلق به مشتریان است و هنوز نمونه صوتی اینجا منتشر نشده است.'},
     highlights:{en:['Short-text English narration','Pronunciation-checked delivery'],fa:['روایت انگلیسی متن کوتاه','تحویل با بررسی تلفظ']},
     tech:['English narration','Audio editing'], url:'', linkType:'none'
   },
@@ -145,7 +145,7 @@ export const projects = [
     title:{en:'Video Editing Work',fa:'کار تدوین ویدیو'},
     status:{en:'Freelance work · completed',fa:'کار فریلنسری · انجام‌شده'},
     role:{en:'Video editor',fa:'تدوین‌گر'},
-    description:{en:'Freelance editing of hotel-review videos — pacing, cuts, and a clean final export for the client.',fa:'تدوین فریلنسری ویدیوهای معرفی هتل؛ ریتم، برش و خروجی نهایی تمیز برای مشتری.'},
+    description:{en:'Premiere editing of a hotel-review clip, completed on Karlancer with a 5-star employer review — pacing, cuts, and a clean final export.',fa:'تدوین پریمیر کلیپ نقد و بررسی هتل، انجام‌شده در کارلنسر با نظر پنج‌ستاره کارفرما؛ ریتم، برش و خروجی نهایی تمیز.'},
     highlights:{en:['Hotel-review videos','Clean final exports'],fa:['ویدیوهای معرفی هتل','خروجی نهایی تمیز']},
     tech:['Video editing','Captions'], url:'', linkType:'none'
   },
@@ -186,6 +186,15 @@ export const projects = [
     description:{en:'An e-commerce site for digital products, accounts, and subscriptions, built with WordPress and WooCommerce — custom theme, custom homepage layouts, payment gateway, and eNAMAD. Now offline; promoted earlier through my Telegram channel.',fa:'وب‌سایت تجارت الکترونیک برای محصولات دیجیتال، حساب‌ها و اشتراک‌ها با WordPress و WooCommerce؛ قالب سفارشی، چیدمان‌های سفارشی صفحه اصلی، درگاه پرداخت و نماد اعتماد. اکنون آفلاین است و پیش‌تر از کانال تلگرام من معرفی شده بود.'},
     highlights:{en:['WordPress + WooCommerce','Custom theme & homepage','Payment gateway + eNAMAD'],fa:['WordPress و WooCommerce','قالب و صفحه اصلی سفارشی','درگاه پرداخت و نماد اعتماد']},
     tech:['WordPress','WooCommerce','HTML','CSS'], url:'', linkType:'none'
+  },
+  {
+    id:'laravel-education', categories:['websites'], filters:['web','education'], icon:'L', version:'', license:'', stars:null,
+    title:{en:'Educational Platform with Custom Dashboard',fa:'پلتفرم آموزشی با داشبورد اختصاصی'},
+    status:{en:'Portfolio sample · Karlancer',fa:'نمونه‌کار · کارلنسر'},
+    role:{en:'Designer & developer',fa:'طراح و توسعه‌دهنده'},
+    description:{en:'Design and development of an educational platform with a custom dashboard, built with Laravel. Shown among my Karlancer portfolio samples.',fa:'طراحی و توسعه یک پلتفرم آموزشی با داشبورد اختصاصی با استفاده از Laravel؛ از نمونه‌کارهای من در کارلنسر.'},
+    highlights:{en:['Custom dashboard','Laravel build'],fa:['داشبورد اختصاصی','ساخته‌شده با Laravel']},
+    tech:['Laravel','PHP','Web'], url:'', linkType:'none'
   },
   {
     id:'zhe', categories:['websites'], filters:['web','education'], icon:'ژ', version:'', license:'', stars:null,
@@ -234,4 +243,15 @@ export const interests = [
   {icon:'♪', title:{en:'Music',fa:'موسیقی'}, text:{en:'A creative counterweight to technical work.',fa:'تعادلی خلاقانه در برابر کار فنی.'}},
   {icon:'Aa', title:{en:'Languages',fa:'زبان‌ها'}, text:{en:'Persian and English as bridges between people and systems.',fa:'فارسی و انگلیسی به‌عنوان پل میان انسان‌ها و سیستم‌ها.'}},
   {icon:'✎', title:{en:'Learning',fa:'یادگیری'}, text:{en:'Continuous learning across software, language, and digital craft.',fa:'یادگیری پیوسته در نرم‌افزار، زبان و مهارت دیجیتال.'}}
+];
+
+export const karlancerReviews = [
+  { project:{en:'Short English voice-over with a human voice',fa:'گویندگی متن کوتاه انگلیسی با صدای انسانی'}, author:'AhmadReza.V', date:{en:'23 Tir 1405',fa:'۲۳ تیر ۱۴۰۵'}, stars:5,
+    text:{en:'“Excellent — pronunciation and voice.”',fa:'«عالی بود؛ تلفظ و صدا.»'} },
+  { project:{en:'Premiere editing for a hotel-review clip',fa:'تدوین پریمیر برای کلیپ نقد و بررسی هتل'}, author:'Maziar.M', date:{en:'1 Tir 1400',fa:'۱ تیر ۱۴۰۰'}, stars:5,
+    text:{en:'“Very satisfied — the work was done well and earned my satisfaction. We will work together again.”',fa:'«خیلی راضی بودم؛ کار رو خوب انجام داد و رضایت منو جلب کرد. قراره بازم کار کنیم.»'} },
+  { project:{en:'English essay',fa:'انشای انگلیسی'}, author:'Karlancer employer', date:{en:'21 Bahman 1399',fa:'۲۱ بهمن ۱۳۹۹'}, stars:5,
+    text:{en:'“I had a handwritten essay; it was written beautifully, without any flaw. Thank you.”',fa:'«یک انشا با دست‌خط داشتم؛ به زیبایی تمام برام نوشتند، بدون هیچ ایرادی. ممنونم.»'} },
+  { project:{en:'100-page typing job',fa:'تایپ ۱۰۰ صفحه‌ای'}, author:'Karlancer employer', date:{en:'21 Bahman 1399',fa:'۲۱ بهمن ۱۳۹۹'}, stars:5,
+    text:{en:'“The work was done without spelling errors — the best choice. Thank you; we will definitely work together again.”',fa:'«بدون غلط املایی کار را انجام دادند؛ بهترین گزینه هستی، ممنون. حتماً با هم کار خواهیم کرد.»'} }
 ];
