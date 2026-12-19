@@ -367,8 +367,8 @@ function renderReviews() {
   const grid = $('#reviews-grid'); if (!grid) return;
   grid.innerHTML = karlancerReviews.map((r) => `<article class="card review-card">
     <p class="review-stars" aria-label="${r.stars} / 5">${'★'.repeat(r.stars)}</p>
-    <h4>${escapeHtml(r.project[state.lang])}</h4>
-    <blockquote>${escapeHtml(r.text[state.lang])}</blockquote>
-    <p class="review-meta">${escapeHtml(r.author)} · ${escapeHtml(r.date[state.lang])} · Karlancer</p>
+    <h4>${escapeHtml(r.project[language])}</h4>
+    <blockquote>${escapeHtml(r.text[language])}</blockquote>
+    <p class="review-meta">${escapeHtml(r.author)} · ${escapeHtml(r.date[language])} · Karlancer</p>
   </article>`).join('');
 }
