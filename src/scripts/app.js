@@ -1,6 +1,6 @@
 import en from '../locales/en.js';
 import fa from '../locales/fa.js';
-import { site, services, projects, skillGroups, interests } from '../data/content.js';
+import { site, services, projects, skillGroups, interests, karlancerReviews } from '../data/content.js';
 import { normalizeLanguage, getPath, validateInquiry, buildInquiryBrief } from './core.js';
 
 const locales = { en, fa };
@@ -190,7 +190,7 @@ function renderAll() {
   locale = locales[language];
   applyStaticText();
   renderHero(); renderAbout(); renderServiceFilters(); renderServices();
-  renderProjectFilters(); renderProjects(); renderSkills(); renderInterests();
+  renderProjectFilters(); renderProjects(); renderReviews(); renderSkills(); renderInterests();
   renderFormOptions(); observeReveals();
 }
 
@@ -362,3 +362,13 @@ addEventListener('scroll', () => {
 
 renderAll();
 loadGitHubStats();
+
+function renderReviews() {
+  const grid = $('#reviews-grid'); if (!grid) return;
+  grid.innerHTML = karlancerReviews.map((r) => `<article class="card review-card">
+    <p class="review-stars" aria-label="${r.stars} / 5">${'★'.repeat(r.stars)}</p>
+    <h4>${escapeHtml(r.project[state.lang])}</h4>
+    <blockquote>${escapeHtml(r.text[state.lang])}</blockquote>
+    <p class="review-meta">${escapeHtml(r.author)} · ${escapeHtml(r.date[state.lang])} · Karlancer</p>
+  </article>`).join('');
+}
