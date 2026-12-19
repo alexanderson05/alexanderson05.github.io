@@ -310,3 +310,9 @@ button { cursor:pointer; }
 /* Photo logo */
 img.monogram { object-fit:cover; padding:0; }
 img.ax-core { object-fit:cover; padding:0; }
+
+.reviews-block { margin-top: 2.5rem; }
+.reviews-grid { margin-top: 1rem; }
+.review-card blockquote { margin: .5rem 0; line-height: 1.9; }
+.review-stars { color: #f5b301; letter-spacing: .15em; margin: 0; }
+.review-meta { opacity: .75; font-size: .9em; }
